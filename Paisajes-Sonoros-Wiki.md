@@ -41,7 +41,7 @@ A continuación se muestran las tres funciones principales.
 
 ![Página principal de la sección Crear tu Cuestionario](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html.PNG)
 
-> En el primer punto se añaden los audios o el contenido multimedia.
+> En el primer punto se añaden los audios o el contenido multimedia. Si el formato añadido de un archivo no es correcto este se avisará al usuario situando una x roja (como la que se muestra en la imagen). En caso de que los formatos sean correctos, se notificará al usuario mostrando un "tick" verde (en la misma ubicación que la x roja que se muestra en la imagen anterior).
 
 > Después se seleccionan las preguntas que se quieren añadir al cuestionario.
 
