@@ -5,7 +5,7 @@
 > * [Información técnica usada.](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/_new#:~:text=%C3%8Dndice-,Introducci%C3%B3n,-Informaci%C3%B3n%20t%C3%A9cnica%20usada)
 > * [¿Cómo funciona la Aplicación?](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Paisajes-Sonoros-Wiki#c%C3%B3mo-funciona-la-aplicaci%C3%B3n)
 > * [Diario de Desarrollo.](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Paisajes-Sonoros-Wiki#diario-de-desarrollo)
-> * [Páginas usadas para la Aplicación]
+> * [Páginas usadas para la Aplicación](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki#p%C3%A1ginas-usadas-para-la-aplicaci%C3%B3n)
 
 # Introducción
 
