@@ -3,7 +3,7 @@
 * [Información técnica usada.](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki#informaci%C3%B3n-t%C3%A9cnica-usada)
 * [¿Cómo funciona la aplicación?](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki#c%C3%B3mo-funciona-la-aplicaci%C3%B3n)
 * [Diario de Desarrollo](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki#diario-de-desarrollo)
-* [Diario de Desarrollo 23/06/2022](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-1-23062022)
+> * [Diario de Desarrollo 23/06/2022](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-1-23062022)
 > * [Diario de Desarrollo 24/06/2022](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-5-24062022)
 > *[Diario de Desarrollo 02/07/2022](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-6-02072022)
 > * [Diario de Desarrollo 03/07/2022](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-7-03072022)
