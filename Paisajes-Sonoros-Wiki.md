@@ -44,9 +44,9 @@ A continuación se muestran las tres funciones principales.
 |--------------------------------------------------------------------------------------------|
 | Figura 2. Se muestra la sección "Crear tu Cuestionario" |
 
-> En el primer punto se añaden los audios o el contenido multimedia. Si el formato añadido de un archivo no es correcto este se avisará al usuario situando una x roja (como la que se muestra en la imagen). En caso de que los formatos sean correctos, se notificará al usuario mostrando un "tick" verde (en la misma ubicación que la x roja que se muestra en la imagen anterior).
+> * En el primer punto se añaden los audios o el contenido multimedia. Si el formato añadido de un archivo no es correcto este se avisará al usuario situando una x roja (como la que se muestra en la imagen). En caso de que los formatos sean correctos, se notificará al usuario mostrando un "tick" verde (en la misma ubicación que la x roja que se muestra en la imagen anterior).
 
-> Después se seleccionan las preguntas que se quieren añadir al cuestionario.
+> * Después se seleccionan las preguntas que se quieren añadir al cuestionario.
 
 6. **Hacer Cuestionario**: Es un botón por el cuál se comienza a realizar el cuestionario que hay habilitado. Si un usuario ya realizó un examen anteriormente, no es necesario tener que volver a crear un cuestionario puesto que el sistema entiende que el que ya está almacenado es el que el usuario quiere que se rellene. (04/07/2022)***Al no poseer ejemplos sobre cuestionarios sobre paisajes sonoros esta función aún no ha sido implementada***.
 
