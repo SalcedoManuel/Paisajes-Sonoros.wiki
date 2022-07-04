@@ -28,8 +28,9 @@
 > ***La aplicación está actualmente en desarrollo. Por lo tanto, las referencias que se hagan en este apéndice pueden ser alteradas con el paso del tiempo.***
 
 Después del inicio de la aplicación, se muestra al usuario varias opciones:
-![Página provisional](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/index_html.PNG)
-
+|![Página provisional](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/index_html.PNG)|
+|----------------------|
+|Figura 1. Página inicial de la Aplicación|
 1. **Inicio**: botón que sirve para volver a la página inicial (es decir, a esta).
 2. **Contacto**: Botón que muestra dirección de contacto.
 3. **Idioma**: Botón que permite cambiar el idioma de la aplicación. _(04/07/2022) En este momento, esta opción no está habilitada._
@@ -39,7 +40,9 @@ A continuación se muestran las tres funciones principales.
  
 5. **Crear Cuestionario**: Esta función sirve para generar un cuestionario personalizado de forma que el usuario pueda introducir los archivos de audio, video o imágenes que desea usar. Además, se pueden modificar las preguntas que el usuario quiere hacerle al encuestado. En caso de que no se quiera modificar ni añadir nada se puede crear uno por defecto. (04/07/2022) ***A día de hoy, esta última característica no está operativa al no poseer audios, vídeos o imágenes aptas para ello.***
 
-![Página principal de la sección Crear tu Cuestionario](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html.PNG)
+|![Página principal de la sección Crear tu Cuestionario](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html.PNG)|
+|--------------------------------------------------------------------------------------------|
+| Figura 2. Se muestra la sección "Crear tu Cuestionario" |
 
 > En el primer punto se añaden los audios o el contenido multimedia. Si el formato añadido de un archivo no es correcto este se avisará al usuario situando una x roja (como la que se muestra en la imagen). En caso de que los formatos sean correctos, se notificará al usuario mostrando un "tick" verde (en la misma ubicación que la x roja que se muestra en la imagen anterior).
 
@@ -48,6 +51,8 @@ A continuación se muestran las tres funciones principales.
 6. **Hacer Cuestionario**: Es un botón por el cuál se comienza a realizar el cuestionario que hay habilitado. Si un usuario ya realizó un examen anteriormente, no es necesario tener que volver a crear un cuestionario puesto que el sistema entiende que el que ya está almacenado es el que el usuario quiere que se rellene. (04/07/2022)***Al no poseer ejemplos sobre cuestionarios sobre paisajes sonoros esta función aún no ha sido implementada***.
 
 7. **Mostrar Resultados**: El objetivo de esta parte es la de enseñar los datos recogidos para facilitar su posterior análisis de forma que la aplicación cumpla su función de facilitar la recogida y el análisis de los datos. La propia [ISO/TS 12913-3:2019(E)](https://cdn.standards.iteh.ai/samples/75267/fa9dc11899ac4ac39244f3be09f5748e/ISO-TS-12913-2-2018.pdf) muestra representaciones gráficas de los resultados.
-
+|[Ejemplo de una representación gráfica.](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/grafico_image.PNG)|
+|------|
+|Figura 3. Representación gráfica mostrada en la ISO/TS 12913-3:2019|
 
 # Diario de Desarrollo.
