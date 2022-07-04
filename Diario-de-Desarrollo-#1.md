@@ -1,4 +1,4 @@
-# Diario de Desarrollo ##1 Día 23/06/2022
+# Diario de Desarrollo #1 [Día 23/06/2022]
 
 * Añadido index.html que muestra la página inicial.
 * Añadido imágenes y otros recursos estéticos básicos.
