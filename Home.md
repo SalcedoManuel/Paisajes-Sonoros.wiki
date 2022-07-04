@@ -51,11 +51,20 @@ A continuación se muestran las tres funciones principales.
 6. **Hacer Cuestionario**: Es un botón por el cuál se comienza a realizar el cuestionario que hay habilitado. Si un usuario ya realizó un examen anteriormente, no es necesario tener que volver a crear un cuestionario puesto que el sistema entiende que el que ya está almacenado es el que el usuario quiere que se rellene. (04/07/2022)***Al no poseer ejemplos sobre cuestionarios sobre paisajes sonoros esta función aún no ha sido implementada***.
 
 7. **Mostrar Resultados**: El objetivo de esta parte es la de enseñar los datos recogidos para facilitar su posterior análisis de forma que la aplicación cumpla su función de facilitar la recogida y el análisis de los datos. La propia [ISO/TS 12913-3:2019(E)](https://cdn.standards.iteh.ai/samples/75267/fa9dc11899ac4ac39244f3be09f5748e/ISO-TS-12913-2-2018.pdf) muestra representaciones gráficas de los resultados.
-|![Ejemplo de una representación gráfica.](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/grafico_image.PNG)|
-|----------------------|
-|Figura 3. Representación gráfica mostrada en la ISO/TS 12913-3:2019|
+
 |![Ejemplo de una representación gráfica.](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/grafico_image.PNG)|
 |----------------------|
 |Figura 3. Representación gráfica mostrada en la ISO/TS 12913-3:2019|
 
+
 # Diario de Desarrollo.
+## Diario de Desarrollo 1 [23/06/2022]
+## Diario de Desarrollo 2 [23/06/2022]
+## Diario de Desarrollo 3 [23/06/2022]
+## Diario de Desarrollo 4 [23/06/2022]
+## Diario de Desarrollo 5 [24/06/2022]
+## Diario de Desarrollo 6 [02/07/2022]
+## Diario de Desarrollo 7 [03/07/2022]
+## Diario de Desarrollo 8 [04/07/2022]
+## Diario de Desarrollo 9 [04/07/2022]
+## Diario de Desarrollo 10 [04/07/2022]
