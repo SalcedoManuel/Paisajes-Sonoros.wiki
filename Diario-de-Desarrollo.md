@@ -5,24 +5,70 @@
 * Creado el index.js que ejecuta las funciones que la página necesite en ese momento.
 * Creado el main.js que sirve como estructura para que Electron funcione.
 * Añadidos y Creados los archivos "package-lock.json" y "package.json".
- 
+* Creado el archivo "style.css" que sirve para estilizar la página.
 
 
 # Diario de Desarrollo 2 [23/06/2022]
-##
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/9fec18c016bd9d0e0278afb9698d4256a0cd992a)
+* Modificado el index.html creando la barra superior.
+* Modificados los elementos estéticos con el fin de adaptarse mejor a la página web.
+* Modificado el archivo "style.css" añadiendo características básicas.
+
 # Diario de Desarrollo 3 [23/06/2022]
-##
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/4b1b120c4ff4ee41ae03a6a7ec804d93c24bad65)
+* Creado el fichero "create_quiz.html". Es la página usada para la creación de los cuestionarios.
+* Creado el fichero "quiz.html". Es la página usada para la realización de los cuestionarios.
+* Creado el fichero "read_file.html". Es la página usada para mostrar los resultados de los cuestionarios.
+* Modificado el "style.css", añadiendo y eliminando funciones estéticas.
+* Modificado el "main.js" añadiendo funciones de Electron.
+* Modificado el "index.js" añadiendo funciones para comunicarse con el "main.js".
+
+
 # Diario de Desarrollo 4 [23/06/2022]
-##
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/0583239fe725b0fccf40170dc0f0340e936eba10)
+* Modificado el "index.js", optimizando el servicio.
+* Modificado el "main.js", eliminando funciones no necesarias.
+
+ 
 # Diario de Desarrollo 5 [24/06/2022]
-##
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/1fa80e512a279cfeda5a5a07bb26c44d4cbb9eed)
+* Modificado "create_quiz.html", adaptando la página web a lo pedido. 
+* Modificado "index.html", eliminando las políticas de seguridad que solo permite archivos locales.
+* Modificado "index.js", adaptado a lo solicitado en el "create_quiz.html".
+* Modificado "main.js", mejorando la comunicación con el "index.js".
+* Modificado el "package.json".
+* Modificado el "style.css".
+* Modificado el "quiz.html" y "read_file.html".
+
+
 # Diario de Desarrollo 6 [02/07/2022]
-##
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/ffb657ebacf275cabdc62ff2a86920d5d8c7d12d)
+* Modificado el "create_quiz.html", añadiendo opciones de uso.
+* Añadiendo recursos estéticos.
+* Modificando el "index.js", permitiendo tratar de subir ficheros de audio, video o imágenes.
+
 # Diario de Desarrollo 7 [03/07/2022]
-##
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/e17732530b434242084df4c4838c24f6b6eaa31a)
+* Modificado el "create_quiz.html", mejorando el sistema para recoger los ficheros de audio y video.
+* Añadidos recursos estéticos.
+* Modificado "index.html".
+* Modificado "index.js", añadiendo características para la obtención de los archivos multimedia.
+* Modificado el "main.js", cambiando parámetros del tamaño de la ventana.
+* Modificado el "style.css", añadiendo características estéticas.
+
+
 # Diario de Desarrollo 8 [04/07/2022]
-##
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/926eb54b83334ee290b2d793d44dd2e4beab8540)
+* Añadido contenido para la wiki.
+
+
 # Diario de Desarrollo 9 [04/07/2022]
-##
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/7316a4e0eb0c80a933a57c1a3b972e20eb49d66a)
+* Modificado el "create_quiz.html", eliminando funciones de la aplicación obsoletas.
+* Modificado el "index.js", optimizando la opción de subir los archivos multimedia.
+* Añadido contenido para la wiki.
+
+
 # Diario de Desarrollo 10 [04/07/2022]
-## 
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/b97b2fb68ba736c3a907dfb938c7227d7dc0e0d6)
+* Añadido contenido para la Wiki.
