@@ -52,7 +52,7 @@ A continuación se muestran las tres funciones principales.
 
 7. **Mostrar Resultados**: El objetivo de esta parte es la de enseñar los datos recogidos para facilitar su posterior análisis de forma que la aplicación cumpla su función de facilitar la recogida y el análisis de los datos. La propia [ISO/TS 12913-3:2019(E)](https://cdn.standards.iteh.ai/samples/75267/fa9dc11899ac4ac39244f3be09f5748e/ISO-TS-12913-2-2018.pdf) muestra representaciones gráficas de los resultados.
 |![Ejemplo de una representación gráfica.](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/grafico_image.PNG)|
-|----------------------------------------|
+|------------------------------------------------------------------------|
 |Figura 3. Representación gráfica mostrada en la ISO/TS 12913-3:2019|
 
 # Diario de Desarrollo.
