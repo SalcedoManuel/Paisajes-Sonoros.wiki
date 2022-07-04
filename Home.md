@@ -58,13 +58,13 @@ A continuación se muestran las tres funciones principales.
 
 
 # Diario de Desarrollo.
-## Diario de Desarrollo 1 [23/06/2022]
-## Diario de Desarrollo 2 [23/06/2022]
-## Diario de Desarrollo 3 [23/06/2022]
-## Diario de Desarrollo 4 [23/06/2022]
-## Diario de Desarrollo 5 [24/06/2022]
-## Diario de Desarrollo 6 [02/07/2022]
-## Diario de Desarrollo 7 [03/07/2022]
-## Diario de Desarrollo 8 [04/07/2022]
-## Diario de Desarrollo 9 [04/07/2022]
-## Diario de Desarrollo 10 [04/07/2022]
+## [Diario de Desarrollo 1 [23/06/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-1-23062022)
+## [Diario de Desarrollo 2 [23/06/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-2-23062022)
+## [Diario de Desarrollo 3 [23/06/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-3-23062022)
+## [Diario de Desarrollo 4 [23/06/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-4-23062022)
+## [Diario de Desarrollo 5 [24/06/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-5-24062022)
+## [Diario de Desarrollo 6 [02/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-6-02072022)
+## [Diario de Desarrollo 7 [03/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-7-03072022)
+## [Diario de Desarrollo 8 [04/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-8-04072022)
+## [Diario de Desarrollo 9 [04/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-9-04072022)
+## [Diario de Desarrollo 10 [04/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-10-04072022)
