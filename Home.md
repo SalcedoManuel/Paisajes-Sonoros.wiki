@@ -71,4 +71,4 @@ A continuación se muestran las tres funciones principales.
 ## [Diario de Desarrollo 10 [04/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-10-04072022)
 
 # Páginas usadas para la Aplicación
-[Lectura de archivos.](https://developer.mozilla.org/en-US/docs/Web/API/FileList)
+* [Lectura de archivos.](https://developer.mozilla.org/en-US/docs/Web/API/FileList)
