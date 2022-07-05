@@ -72,3 +72,7 @@
 # Diario de Desarrollo 10 [04/07/2022]
 [Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/b97b2fb68ba736c3a907dfb938c7227d7dc0e0d6)
 * Añadido contenido para la Wiki.
+
+# Diario de Desarrollo 11 [05/07/2022]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/8b95d92018d594e831a50a7df7b26cc28cfef8df)
+* Modificado el "create_quiz.html" y el "index.js" con el fin de que la primera función sea ya operativa, aunque no se han corregido la posible existencia de bugs.
