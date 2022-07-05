@@ -21,9 +21,9 @@
 
 # Información técnica usada.
 > La información técnica usada consiste en los estándares o normas empleadas para la creación de la aplicación.
-* [ISO 12913-1](https://cdn.standards.iteh.ai/samples/52161/229d6f3657604d89b8c382a04058a839/ISO-12913-1-2014.pdf)
-* [ISO/DIS 12913-2](https://cdn.standards.iteh.ai/samples/75267/fa9dc11899ac4ac39244f3be09f5748e/ISO-TS-12913-2-2018.pdf)
-* [ISO/TS 12913-3](https://cdn.standards.iteh.ai/samples/69864/27add82ea1724f9599bf0ae2208472f2/ISO-TS-12913-3-2019.pdf)
+* ISO 12913-1
+* ISO/DIS 12913-2
+* ISO/TS 12913-3
 
 # ¿Cómo funciona la aplicación?
 > ***La aplicación está actualmente en desarrollo. Por lo tanto, las referencias que se hagan en este apéndice pueden ser alteradas con el paso del tiempo.***
