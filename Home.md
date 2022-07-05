@@ -73,3 +73,4 @@ A continuación se muestran las tres funciones principales.
 # Páginas usadas para la Aplicación
 * [Lectura de archivos.](https://developer.mozilla.org/en-US/docs/Web/API/FileList)
 * [Lectura de un valor text](https://developer.mozilla.org/es/docs/Web/HTML/Element/input/text)
+* [Convertir a número entero](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/Number/parseInt)
