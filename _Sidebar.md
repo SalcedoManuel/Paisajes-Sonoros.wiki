@@ -8,3 +8,4 @@
 > * [Diario de Desarrollo 02/07/2022](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-6-02072022)
 > * [Diario de Desarrollo 03/07/2022](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-7-03072022)
 > * [Diario de Desarrollo 04/07/2022](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-9-04072022)
+> * [Diario de Desarrollo 05/07/2022](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-11-05072022)
