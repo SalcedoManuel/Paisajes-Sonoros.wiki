@@ -62,9 +62,12 @@ A continuación se muestran las tres funciones principales.
 >* De esta forma el usuario puede asignar fácilmente cada archivo a cada escenario. Además, el usuario deberá introducir el nombre de cada escenario de forma que a la hora de realizar el test el usuario tenga mayor facilidad para resolverlo. Si los archivos introducidos son correctos tanto en número como en el formato aparecerá un "tick" verde de forma que el usuario pueda ver que todo está correcto.
 
 >*  A continuación se muestra como quedaría si se hubiesen introducido todos los ficheros correctamente.
+
+
 |![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html9.PNG)|
 |-------------------|
 | Figura 4. Ejemplo de una recogida de ficheros de 3 Escenarios y un sistema de grabación |
+
 
 >* Después de introducir los archivos, en la parte inferior de la página se puede apreciar que aparecen las preguntas seleccionables de forma que el usuario pueda configurar y seleccionar las que quiere. En caso de que se quiera seleccionar todas las opciones lo único que tiene que hacer es pulsar el botón "Seleccionar" que aparece justo debajo.
 
