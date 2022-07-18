@@ -83,7 +83,7 @@ A continuación se muestran las tres funciones principales.
 
 |![Ejemplo de una representación gráfica.](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/grafico_image.PNG)|
 |----------------------|
-|Figura 3. Representación gráfica mostrada en la ISO/TS 12913-3:2019|
+|Figura 6. Representación gráfica mostrada en la ISO/TS 12913-3:2019|
 
 
 # Diario de Desarrollo.
