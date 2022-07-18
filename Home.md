@@ -39,13 +39,26 @@ Después del inicio de la aplicación, se muestra al usuario varias opciones:
 
 A continuación se muestran las tres funciones principales.
  
-5. **Crear Cuestionario**: Esta función sirve para generar un cuestionario personalizado de forma que el usuario pueda introducir los archivos de audio, video o imágenes que desea usar. Además, se pueden modificar las preguntas que el usuario quiere hacerle al encuestado. En caso de que no se quiera modificar ni añadir nada se puede crear uno por defecto. (04/07/2022) ***A día de hoy, esta última característica no está operativa al no poseer audios, vídeos o imágenes aptas para ello.***
+5. **Crear Cuestionario**: Esta función sirve para generar un cuestionario personalizado de forma que el usuario pueda introducir los archivos de audio, video o imágenes que desea usar. Además, se pueden modificar las preguntas que el usuario quiere hacerle al encuestado. En caso de que no se quiera modificar ni añadir nada se puede crear uno por defecto.
 
-|![Página principal de la sección Crear tu Cuestionario](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html.PNG)|
+|![Página principal de la sección Crear tu Cuestionario](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html3.png)|
 |--------------------------------------------------------------------------------------------|
 | Figura 2. Se muestra la sección "Crear tu Cuestionario" |
 
-> * En el primer punto se añaden los audios o el contenido multimedia. Si el formato añadido de un archivo no es correcto este se avisará al usuario situando una x roja (como la que se muestra en la imagen). En caso de que los formatos sean correctos, se notificará al usuario mostrando un "tick" verde (en la misma ubicación que la x roja que se muestra en la imagen anterior).
+> * En el primer punto se debe añadir el nombre del Cuestionario de forma que se pueda distinguir cada cuestionario. 
+> * En el segundo punto aparecen dos opciones desplegables, en la de la izquierda (desplegada) se pulsará sobre el número que marque cuántos paisajes sonoros habrá. En la segunda opción aparece los sistemas de grabación o el número de grabaciones que se harán por cada lugar. Ambos valores se mostrarán de inicio como el de la derecha sin desplegar, solo cuando se sitúa el ratón por encima de uno de ellos se muestran la opciones. Se decidió de origen capar tanto el número de lugares como las grabaciones por lugar a **3** cada uno. Esto hace solo sea necesario como máximo introducir 9 archivos de audio y de apoyo visual.
+>* Después de introducir todos los valores (Si no se modifica el valor de lugares, no se pasa al siguiente paso).
+
+|![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html4.PNG)|
+|![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html6.PNG)|
+|![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html7.PNG)|
+|--------------------------------------------------------------------------------------------|
+| Figura 3. Se muestra la apariencia de la recogida de archivos. |
+
+>* Después de haber seleccionado la 
+
+
+añaden los audios o el contenido multimedia. Si el formato añadido de un archivo no es correcto este se avisará al usuario situando una x roja (como la que se muestra en la imagen). En caso de que los formatos sean correctos, se notificará al usuario mostrando un "tick" verde (en la misma ubicación que la x roja que se muestra en la imagen anterior).
 
 > * Después se seleccionan las preguntas que se quieren añadir al cuestionario.
 
