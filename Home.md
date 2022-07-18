@@ -77,7 +77,7 @@ A continuación se muestran las tres funciones principales.
 ## [Diario de Desarrollo 16 [13/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-16-13072022)
 ## [Diario de Desarrollo 17 [14/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-17-14072022)
 ## [Diario de Desarrollo 18 [15/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-18-15072022)
-## [Diario de Desarrollo 19 [17/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-18-17072022)
+## [Diario de Desarrollo 19 [17/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-19-17072022)
 
 # Páginas usadas para la Aplicación
 * [Lectura de archivos.](https://developer.mozilla.org/en-US/docs/Web/API/FileList)
