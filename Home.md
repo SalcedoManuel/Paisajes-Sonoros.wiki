@@ -47,20 +47,31 @@ A continuación se muestran las tres funciones principales.
 
 > * En el primer punto se debe añadir el nombre del Cuestionario de forma que se pueda distinguir cada cuestionario. 
 > * En el segundo punto aparecen dos opciones desplegables, en la de la izquierda (desplegada) se pulsará sobre el número que marque cuántos paisajes sonoros habrá. En la segunda opción aparece los sistemas de grabación o el número de grabaciones que se harán por cada lugar. Ambos valores se mostrarán de inicio como el de la derecha sin desplegar, solo cuando se sitúa el ratón por encima de uno de ellos se muestran la opciones. Se decidió de origen capar tanto el número de lugares como las grabaciones por lugar a **3** cada uno. Esto hace solo sea necesario como máximo introducir 9 archivos de audio y de apoyo visual.
->* Después de introducir todos los valores (Si no se modifica el valor de lugares, no se pasa al siguiente paso).
+>* Después de introducir todos los valores (Si no se modifica el valor de lugares, no se pasa al siguiente paso) se pulsa el botón "Iniciar recogida de archivos".
 
 |![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html4.PNG)|
+|---------------|
 |![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html6.PNG)|
+|---------------|
 |![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html7.PNG)|
-|--------------------------------------------------------------------------------------------|
+|----------------------------------------------------------------|
 | Figura 3. Se muestra la apariencia de la recogida de archivos. |
 
->* Después de haber seleccionado la 
+>* Después de haber seleccionado la opción para iniciar este proceso se activarán una de las opciones que muestra en la Figura 3.
 
+>* De esta forma el usuario puede asignar fácilmente cada archivo a cada escenario. Además, el usuario deberá introducir el nombre de cada escenario de forma que a la hora de realizar el test el usuario tenga mayor facilidad para resolverlo. Si los archivos introducidos son correctos tanto en número como en el formato aparecerá un "tick" verde de forma que el usuario pueda ver que todo está correcto.
 
-añaden los audios o el contenido multimedia. Si el formato añadido de un archivo no es correcto este se avisará al usuario situando una x roja (como la que se muestra en la imagen). En caso de que los formatos sean correctos, se notificará al usuario mostrando un "tick" verde (en la misma ubicación que la x roja que se muestra en la imagen anterior).
+>*  A continuación se muestra como quedaría si se hubiesen introducido todos los ficheros correctamente.
+|![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html9.PNG)|
+|-------------------|
 
-> * Después se seleccionan las preguntas que se quieren añadir al cuestionario.
+>* Después de introducir los archivos, en la parte inferior de la página se puede apreciar que aparecen las preguntas seleccionables de forma que el usuario pueda configurar y seleccionar las que quiere. En caso de que se quiera seleccionar todas las opciones lo único que tiene que hacer es pulsar el botón "Seleccionar" que aparece justo debajo.
+
+|![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html8.PNG)|
+|-------------------|
+| Figura 5. Preguntas seleccionables del Cuestionario |
+
+> * Después se pulsa el botón de "Finalizar", acabando con la creación del test.
 
 6. **Hacer Cuestionario**: Es un botón por el cuál se comienza a realizar el cuestionario que hay habilitado. Si un usuario ya realizó un examen anteriormente, no es necesario tener que volver a crear un cuestionario puesto que el sistema entiende que el que ya está almacenado es el que el usuario quiere que se rellene. (04/07/2022)***Al no poseer ejemplos sobre cuestionarios sobre paisajes sonoros esta función aún no ha sido implementada***.
 
