@@ -64,11 +64,12 @@ A continuación se muestran las tres funciones principales.
 >*  A continuación se muestra como quedaría si se hubiesen introducido todos los ficheros correctamente.
 |![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html9.PNG)|
 |-------------------|
+| Figura 4. Ejemplo de una recogida de ficheros de 3 Escenarios y un sistema de grabación |
 
 >* Después de introducir los archivos, en la parte inferior de la página se puede apreciar que aparecen las preguntas seleccionables de forma que el usuario pueda configurar y seleccionar las que quiere. En caso de que se quiera seleccionar todas las opciones lo único que tiene que hacer es pulsar el botón "Seleccionar" que aparece justo debajo.
 
-|![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html8.PNG)|
-|-------------------|
+| ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html8.PNG) |
+|-----------------------------------------------------|
 | Figura 5. Preguntas seleccionables del Cuestionario |
 
 > * Después se pulsa el botón de "Finalizar", acabando con la creación del test.
