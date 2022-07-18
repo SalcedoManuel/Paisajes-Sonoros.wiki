@@ -94,21 +94,32 @@
 * Se han modificando los archivos de estilo que funcionan en la creación de archivos "style.css" y "style_create.css" para adaptar el resultado visual a las mejoras.
 
 # Diario de Desarrollo 15 [09/07/2022]
-[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/8b95d92018d594e831a50a7df7b26cc28cfef8df)
-* Modificado el "create_quiz.html" y el "index.js" con el fin de que la primera función sea ya operativa, aunque no se han corregido la posible existencia de bugs.
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/e64fe6bf8f633d68182006fcbbb06f924ef83d36)
+* Modificado el "create_quiz.html", el "functions.js" y el "index.js" para optimizar el uso de las plantillas en la aplicación.
+* Creado el "plantillas_json.json" y platillas/plantilla_json.json" como plantillas de guardado de contenido.
 
 # Diario de Desarrollo 16 [13/07/2022]
-[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/8b95d92018d594e831a50a7df7b26cc28cfef8df)
-* Modificado el "create_quiz.html" y el "index.js" con el fin de que la primera función sea ya operativa, aunque no se han corregido la posible existencia de bugs.
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/2fa4173e28356cab9f928942fc9848b3d8fb4acc)
+* Modificado el "index.js" optimizando el uso enviando la información al "main.js" con el fin de que la aplicación principal sepa el número de Cuestionarios creados.
+* Modificado el "main.js" para permitir recibir el nombre del fichero que "index.js" ha creado.
+* Creado el "main.json" con el fin de guardar la información de la aplicación para que en caso de cierre inesperado se pueda continuar en el punto más próximo posible de donde se quedó.
 
 # Diario de Desarrollo 17 [14/07/2022]
-[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/8b95d92018d594e831a50a7df7b26cc28cfef8df)
-* Modificado el "create_quiz.html" y el "index.js" con el fin de que la primera función sea ya operativa, aunque no se han corregido la posible existencia de bugs.
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/d1e0dab55aba1967401c7748974005a1b50bf9c0)
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/e04d92de2e2899983c8f56b6fc66c9b64e1d091d)
+* Modificado el "main.js" con el fin de corregir algunos errores.
+* Inicio de la modificación del "quiz.html", dando por cerrado el desarrollo de la función de "Crear Cuestionario".
+
 
 # Diario de Desarrollo 18 [15/07/2022]
-[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/8b95d92018d594e831a50a7df7b26cc28cfef8df)
-* Modificado el "create_quiz.html" y el "index.js" con el fin de que la primera función sea ya operativa, aunque no se han corregido la posible existencia de bugs.
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/bbb3163edacb50c95ea7b174cdbeab27c13a923a)
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/e70fc2ffcfb537fdc41b9654ba380d6bd9bbfaf8)
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/bbb3163edacb50c95ea7b174cdbeab27c13a923a)
+* Creado el "index-quiz.js" y el "style_quiz.css" para trabajar sobre las complicaciones que pueda generar la creación del proyecto.
+* Modificado el "main.js" eliminando código redundante o no necesario y añadiendo código necesario.
+
 
 # Diario de Desarrollo 19 [17/07/2022]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/69f55338082b2d3bbc141783d3b78d9afad410ff)
 [Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/8b95d92018d594e831a50a7df7b26cc28cfef8df)
-* Modificado el "create_quiz.html" y el "index.js" con el fin de que la primera función sea ya operativa, aunque no se han corregido la posible existencia de bugs.
+* Creado el "functions_quiz.js" con el fin de optimizar el código y hacer más legible "index-quiz.js". 
