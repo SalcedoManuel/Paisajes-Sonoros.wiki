@@ -70,7 +70,14 @@ A continuación se muestran las tres funciones principales.
 ## [Diario de Desarrollo 9 [04/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-9-04072022)
 ## [Diario de Desarrollo 10 [04/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-10-04072022)
 ## [Diario de Desarrollo 11 [05/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-11-05072022)
-## [Diario de Desarrollo 11 [05/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-11-05072022)
+## [Diario de Desarrollo 12 [06/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-12-06072022)
+## [Diario de Desarrollo 13 [13/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-13-13072022)
+## [Diario de Desarrollo 14 [08/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-14-14072022)
+## [Diario de Desarrollo 15 [09/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-15-09072022)
+## [Diario de Desarrollo 16 [13/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-16-13072022)
+## [Diario de Desarrollo 17 [14/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-17-14072022)
+## [Diario de Desarrollo 18 [15/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-18-15072022)
+## [Diario de Desarrollo 19 [17/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-18-17072022)
 
 # Páginas usadas para la Aplicación
 * [Lectura de archivos.](https://developer.mozilla.org/en-US/docs/Web/API/FileList)
