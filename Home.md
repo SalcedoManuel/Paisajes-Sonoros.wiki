@@ -116,3 +116,4 @@ A continuación se muestran las tres funciones principales.
 * [Insertar solo números](https://developer.mozilla.org/es/docs/Web/HTML/Element/input/number)
 * [Elegir una opción seleccionada entre todas](https://stackoverflow.com/questions/9618504/how-to-get-the-selected-radio-button-s-value)
 * [SweetAlert](https://sweetalert.js.org/guides/)
+* [Eliminar fichero con node](https://midu.dev/como-eliminar-un-ficher-con-node-js/)
