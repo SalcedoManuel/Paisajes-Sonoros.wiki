@@ -66,27 +66,27 @@ A continuación se muestran las tres funciones principales.
 |----------------------------------------------------------------|
 | Figura 5. Se muestra la apariencia de la recogida de archivos. |
 
->* Después de haber seleccionado la opción para iniciar este proceso se activarán una de las opciones que muestra en la Figura 3.
+>* Después de haber seleccionado la opción para iniciar este proceso se activa alguna de las opciones que muestra en la Figura 5.
 
->* De esta forma el usuario puede asignar fácilmente cada archivo a cada escenario. Además, el usuario deberá introducir el nombre de cada escenario de forma que a la hora de realizar el test el usuario tenga mayor facilidad para resolverlo. Si los archivos introducidos son correctos tanto en número como en el formato aparecerá un "tick" verde de forma que el usuario pueda ver que todo está correcto.
+>* De esta forma el usuario puede asignar fácilmente cada archivo a cada escenario. Además, el usuario deberá introducir el nombre de cada escenario de forma que a la hora de realizar el test el usuario tenga mayor facilidad para resolverlo al saber a que escenario corresponde cada audio. Si los archivos introducidos son correctos tanto en número como en el formato aparecerá un "tick" verde de forma que el usuario pueda ver que todo está correcto. En el formato de la parte "Videos" se admite tanto imágenes como videos.
 
 >*  A continuación se muestra como quedaría si se hubiesen introducido todos los ficheros correctamente.
 
 
 |![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html9.PNG)|
 |-------------------|
-| Figura 4. Ejemplo de una recogida de ficheros de 3 Escenarios y un sistema de grabación |
+| Figura 6. Ejemplo de una recogida de ficheros de 3 Escenarios y un sistema de grabación |
 
 
->* Después de introducir los archivos, en la parte inferior de la página se puede apreciar que aparecen las preguntas seleccionables de forma que el usuario pueda configurar y seleccionar las que quiere. En caso de que se quiera seleccionar todas las opciones lo único que tiene que hacer es pulsar el botón "Seleccionar" que aparece justo debajo.
+>* Después de introducir los archivos, en la parte inferior de la página se puede apreciar que aparecen las preguntas que el usuario tendrá que responder a su vez. Esto facilita a que el creador del cuestionario pueda adaptar tanto los contenidos multimedia a las preguntas.
 
 | ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html8.PNG) |
 |-----------------------------------------------------|
-| Figura 5. Preguntas seleccionables del Cuestionario |
+| Figura 7. Preguntas seleccionables del Cuestionario |
 
 > * Después se pulsa el botón de "Finalizar", acabando con la creación del test.
 
-6. **Hacer Cuestionario**: Es un botón por el cuál se comienza a realizar el cuestionario que hay habilitado. Si un usuario ya realizó un examen anteriormente, no es necesario tener que volver a crear un cuestionario puesto que el sistema entiende que el que ya está almacenado es el que el usuario quiere que se rellene. (04/07/2022)***Al no poseer ejemplos sobre cuestionarios sobre paisajes sonoros esta función aún no ha sido implementada***.
+6. **Hacer Cuestionario**: Es un botón por el cuál se comienza a realizar el cuestionario que hay habilitado. Si un usuario ya realizó un examen anteriormente, no es necesario tener que volver a crear un cuestionario puesto que el sistema entiende que el que ya está almacenado es el que el usuario quiere que se rellene. 
 
 7. **Mostrar Resultados**: El objetivo de esta parte es la de enseñar los datos recogidos para facilitar su posterior análisis de forma que la aplicación cumpla su función de facilitar la recogida y el análisis de los datos. La propia [ISO/TS 12913-3:2019(E)](https://cdn.standards.iteh.ai/samples/75267/fa9dc11899ac4ac39244f3be09f5748e/ISO-TS-12913-2-2018.pdf) muestra representaciones gráficas de los resultados.
 
