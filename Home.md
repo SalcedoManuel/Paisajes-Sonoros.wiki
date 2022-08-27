@@ -12,10 +12,9 @@
 
 * El objetivo principal de esta aplicación es la de **recoger los resultados de los cuestionarios sobre Paisajes Sonoros**. Además de la aplicación, existirá una página web por si algún sistema operativo no soporta la "***app***" de forma  que se pueda realizar la encuesta.
 
-* Estos cuestionarios consisten en escuchar uno o varios audios y responder a las preguntas marcadas. Estos audios pueden ir acompañados de apoyo visual aunque no es estrictamente necesario.
+* Estos cuestionarios consisten en escuchar uno o varios audios y responder a las preguntas generadas por la aplicación. Estos audios deben ir acompañados de apoyo visual.
 
-
-* Después de que el encuestado acabe de responder a todas las preguntas y decida terminar el cuestionario, la aplicación debe guardar la información recogida para su posterior análisis. 
+* Después de que el encuestado acabe de responder a todas las preguntas y decida terminar el cuestionario, la aplicación guarda la información recogida en un archivo para su posterior análisis. 
 
 * Esta aplicación está desarrollada gracias a un paquete de **node.js** llamado ***Electron*** el cuál permite crear aplicaciones de escritorio con interfaces gráficas usando las mismas tecnologías que se usan para la creación de las páginas web: **HTML, Javascript y CSS**. Estas aplicaciones son multiplataforma garantizando que se puedan usar en los sistemas operativos **Windows, Linux y macOS **.
 
@@ -32,14 +31,22 @@ Después del inicio de la aplicación, se muestra al usuario varias opciones:
 |![Página provisional](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/index_html.PNG)|
 |----------------------|
 |Figura 1. Página inicial de la Aplicación|
-1. **Inicio**: botón que sirve para volver a la página inicial (es decir, a esta).
-2. **Contacto**: Botón que muestra dirección de contacto.
-3. **Idioma**: Botón que permite cambiar el idioma de la aplicación. _(04/07/2022) En este momento, esta opción no está habilitada._
-4. **Ayuda**: Al pulsar, el sistema muestra lo que hace cada botón de forma que el usuario pueda elegir lo que hacer con facilidad.
+
+|[index_html](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/index_html2.PNG)|
+|----------------------|
+|Figura 2. Página inicial de la Aplicación|
+
+|[index_html](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/index_html3.PNG)|
+|----------------------|
+|Figura 3. Página inicial de la Aplicación|
+
+1. **Contacto**: Botón que muestra una dirección de correo de contacto.
+2. **Ajustes**: Esta característica sirve para dos funciones claves, la primera es la de resetear el archivo donde se guarda la información más importante de la aplicación y la segunda es la de activar o desactivar el "Modo Root", este modo es muy útil cuando se tienen que realizar muchos cuestionarios seguidos eliminando opciones al encuestado facilitándole la tarea de rellenar el cuestionario. 
+4. **Ayuda**: Al pulsar, el sistema explica lo que hacen las funciones principales sin necesidad de tener que volver al menú principal.
 
 A continuación se muestran las tres funciones principales.
  
-5. **Crear Cuestionario**: Esta función sirve para generar un cuestionario personalizado de forma que el usuario pueda introducir los archivos de audio, video o imágenes que desea usar. Además, se pueden modificar las preguntas que el usuario quiere hacerle al encuestado. En caso de que no se quiera modificar ni añadir nada se puede crear uno por defecto.
+5. **Crear un Cuestionario**: Esta función sirve para generar un cuestionario personalizado de forma que el usuario pueda introducir los archivos de audio, video o imágenes que desea usar. Además, se pueden modificar las preguntas que el usuario quiere hacerle al encuestado. En caso de que no se quiera modificar ni añadir nada se puede crear uno por defecto.
 
 |![Página principal de la sección Crear tu Cuestionario](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html3.png)|
 |--------------------------------------------------------------------------------------------|
