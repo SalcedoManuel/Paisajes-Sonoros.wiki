@@ -32,11 +32,11 @@ Después del inicio de la aplicación, se muestra al usuario varias opciones:
 |----------------------|
 |Figura 1. Página inicial de la Aplicación|
 
-|[index_html](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/index_html2.PNG)|
+|![index_html](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/index_html2.PNG)|
 |----------------------|
 |Figura 2. Página inicial de la Aplicación|
 
-|[index_html](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/index_html3.PNG)|
+|![index_html](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/index_html3.PNG)|
 |----------------------|
 |Figura 3. Página inicial de la Aplicación|
 
