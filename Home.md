@@ -82,7 +82,7 @@ A continuación se muestran las tres funciones principales.
 
 | ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html8.PNG) |
 |-----------------------------------------------------|
-| Figura 7. Preguntas seleccionables del Cuestionario |
+| Figura 7. Preguntas del Cuestionario |
 
 > * Después se pulsa el botón de "Finalizar", acabando con la creación del test.
 
@@ -90,7 +90,7 @@ A continuación se muestran las tres funciones principales.
 
 | ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_un_cuestionario_html.PNG) |
 |-----------------------------------------------------|
-| Figura 8. Preguntas seleccionables del Cuestionario |
+| Figura 8. Opciones del Cuestionario |
 
 > * La opción de la izquierda "Iniciar Recogida de Datos" comienza el cuestionario que ya se ha elegido anteriormente. En caso de no haber hecho ninguno antes no se activará esta función al no haber ninguno hecho.
 
@@ -98,18 +98,42 @@ A continuación se muestran las tres funciones principales.
    
 | ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_un_cuestionario_html2.PNG) |
 |-----------------------------------------------------|
-| Figura 9. Preguntas seleccionables del Cuestionario |
+| Figura 9. Opciones del Cuestionario y los cuestionarios válidos para rellenar |
 
 Luego de haber seleccionado el Cuestionario se muestran las preguntas generales al participante:
 | ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_un_cuestionario_html3.PNG) |
 |-----------------------------------------------------|
-| Figura 10. Preguntas seleccionables del Cuestionario |
+| Figura 10. Preguntas Generales del Cuestionario |
 
 > * Como se puede apreciar en la pregunta ¿Tienes problemas auditivos? la opción "Sí" aparece con un punto rojo, esto es debido a que si esta opción se queda marcada el cuestionario se acaba al no poder participar personas con problemas auditivos. Después de seleccionar correctamente las respuestas se pasa a las preguntas sobre el escenario.  
 
 | ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_un_cuestionario_html4.PNG) |
 |-----------------------------------------------------|
-| Figura 11. Preguntas seleccionables del Cuestionario |
+| Figura 11. Preguntas sobre el Escenario |
+
+Luego de las preguntas sobre el escenario se pasan a las preguntas sobre las grabaciones. En este apartado aparecen los contenidos auditivos y multimedia con sus respectivas preguntas.
+
+| ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_un_cuestionario_html5.PNG) |
+|-----------------------------------------------------|
+| Figura 11. Preguntas sobre los sistemas de grabación|
+
+Al acabar de rellenar todas las preguntas sobre los lugares y sobre las grabaciones llegan las preguntas genéricas sobre las tomas. En ella como se puede ver en la Figura 12 hay que ordenar cada una de las tomas en función de los enunciados de las preguntas.
+
+| ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_un_cuestionario_html6.PNG) |
+|-----------------------------------------------------|
+| Figura 12. Preguntas genéricas|
+
+> * En caso de no haber marcado correctamente algunas de las preguntas la APP te mandará un mensaje emergente indicando cuales no se han rellenado de manera satisfactoria.
+
+| ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_un_cuestionario_html7.PNG) |
+|-----------------------------------------------------|
+| Figura 13. Mensaje emergente|
+
+Finalmente se podrá dar al botón de finalizar para acabar el cuestionario. A continuación aparecerá esta página.
+
+| ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_un_cuestionario_html8.PNG) |
+|-----------------------------------------------------|
+| Figura 14. Página de Cuestionario rellenado satisfactoriamente|
 
 7. **Mostrar Resultados**: El objetivo de esta parte es la de enseñar los datos recogidos para facilitar su posterior análisis de forma que la aplicación cumpla su función de facilitar la recogida y el análisis de los datos. La propia [ISO/TS 12913-3:2019(E)](https://cdn.standards.iteh.ai/samples/75267/fa9dc11899ac4ac39244f3be09f5748e/ISO-TS-12913-2-2018.pdf) muestra representaciones gráficas de los resultados.
 
