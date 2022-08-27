@@ -86,7 +86,30 @@ A continuación se muestran las tres funciones principales.
 
 > * Después se pulsa el botón de "Finalizar", acabando con la creación del test.
 
-6. **Hacer Cuestionario**: Es un botón por el cuál se comienza a realizar el cuestionario que hay habilitado. Si un usuario ya realizó un examen anteriormente, no es necesario tener que volver a crear un cuestionario puesto que el sistema entiende que el que ya está almacenado es el que el usuario quiere que se rellene. 
+6. **Rellenar un Cuestionario**: Esta característica sirve para que los encuestados puedan hacer los cuestionarios previamente creados. 
+
+| ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_un_cuestionario_html.PNG) |
+|-----------------------------------------------------|
+| Figura 8. Preguntas seleccionables del Cuestionario |
+
+> * La opción de la izquierda "Iniciar Recogida de Datos" comienza el cuestionario que ya se ha elegido anteriormente. En caso de no haber hecho ninguno antes no se activará esta función al no haber ninguno hecho.
+
+> * La opción de la derecha "Buscar Cuestionarios Creados" muestra todos los cuestionarios ya creados y que son aptos para ser rellenados. Luego el usuario selecciona el cuestionario que quiera hacer.
+   
+| ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_un_cuestionario_html2.PNG) |
+|-----------------------------------------------------|
+| Figura 9. Preguntas seleccionables del Cuestionario |
+
+Luego de haber seleccionado el Cuestionario se muestran las preguntas generales al participante:
+| ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_un_cuestionario_html3.PNG) |
+|-----------------------------------------------------|
+| Figura 10. Preguntas seleccionables del Cuestionario |
+
+> * Como se puede apreciar en la pregunta ¿Tienes problemas auditivos? la opción "Sí" aparece con un punto rojo, esto es debido a que si esta opción se queda marcada el cuestionario se acaba al no poder participar personas con problemas auditivos. Después de seleccionar correctamente las respuestas se pasa a las preguntas sobre el escenario.  
+
+| ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_un_cuestionario_html4.PNG) |
+|-----------------------------------------------------|
+| Figura 11. Preguntas seleccionables del Cuestionario |
 
 7. **Mostrar Resultados**: El objetivo de esta parte es la de enseñar los datos recogidos para facilitar su posterior análisis de forma que la aplicación cumpla su función de facilitar la recogida y el análisis de los datos. La propia [ISO/TS 12913-3:2019(E)](https://cdn.standards.iteh.ai/samples/75267/fa9dc11899ac4ac39244f3be09f5748e/ISO-TS-12913-2-2018.pdf) muestra representaciones gráficas de los resultados.
 
