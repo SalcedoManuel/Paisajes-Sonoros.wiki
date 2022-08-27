@@ -52,7 +52,7 @@ A continuación se muestran las tres funciones principales.
 
 |![Página principal de la sección Crear tu Cuestionario](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html.PNG)|
 |--------------------------------------------------------------------------------------------|
-| Figura 2. Se muestra la sección "Crear tu Cuestionario" |
+| Figura 4. Se muestra la sección "Crear tu Cuestionario" |
 
 > * En el primer punto se debe añadir el nombre del Cuestionario de forma que se pueda distinguir cada cuestionario. 
 > * En el segundo punto aparecen dos opciones desplegables, en la de la izquierda (desplegada) se pulsará sobre el número que marque cuántos paisajes sonoros habrá. En la segunda opción aparece los sistemas de grabación o el número de grabaciones que se harán por cada lugar. Ambos valores se mostrarán de inicio como el de la derecha sin desplegar, solo cuando se sitúa el ratón por encima de uno de ellos se muestran la opciones. Se decidió de origen capar tanto el número de lugares como las grabaciones por lugar a **3** cada uno. Esto hace solo sea necesario como máximo introducir 9 archivos de audio y de apoyo visual.
@@ -60,11 +60,11 @@ A continuación se muestran las tres funciones principales.
 
 |![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html4.PNG)|
 |---------------|
-|![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html6.PNG)|
+|![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html5.PNG)|
 |---------------|
 |![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html7.PNG)|
 |----------------------------------------------------------------|
-| Figura 3. Se muestra la apariencia de la recogida de archivos. |
+| Figura 5. Se muestra la apariencia de la recogida de archivos. |
 
 >* Después de haber seleccionado la opción para iniciar este proceso se activarán una de las opciones que muestra en la Figura 3.
 
