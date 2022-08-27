@@ -27,7 +27,6 @@
 # ¿Cómo funciona la aplicación?
 > ***La aplicación está actualmente en desarrollo. Por lo tanto, las referencias que se hagan en este apéndice pueden ser alteradas con el paso del tiempo.***
 
-Después del inicio de la aplicación, se muestra al usuario varias opciones:
 |![Página provisional](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/index_html.PNG)|
 |----------------------|
 |Figura 1. Página inicial de la Aplicación|
@@ -39,6 +38,9 @@ Después del inicio de la aplicación, se muestra al usuario varias opciones:
 |![index_html](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/index_html3.PNG)|
 |----------------------|
 |Figura 3. Página inicial de la Aplicación|
+
+
+Después del inicio de la aplicación, se muestra al usuario varias opciones:
 
 1. **Contacto**: Botón que muestra una dirección de correo de contacto.
 2. **Ajustes**: Esta característica sirve para dos funciones claves, la primera es la de resetear el archivo donde se guarda la información más importante de la aplicación y la segunda es la de activar o desactivar el "Modo Root", este modo es muy útil cuando se tienen que realizar muchos cuestionarios seguidos eliminando opciones al encuestado facilitándole la tarea de rellenar el cuestionario. 
