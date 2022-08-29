@@ -145,16 +145,41 @@ A continuación, se muestra página que muestra los resultados de los Cuestionar
 Para observar los cuestionarios que se han realizado al menos una vez es necesario pulsar el botón "Cargar Resultados".
 |![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/mostrar_resultados_html2.PNG)|
 |------------|
-|Figura 16. Resúmenes de los Resultados del Cuestionario.|
-|
+|Figura 16. Cargar los Resultados del Cuestionario.|
+
+
 Después de clickear la opción para mostrar los resultados en la tabla aparecerán ordenados dependiendo de la fecha de realización.
 
-![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/mostrar_resultados_html3.PNG)
+|![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/mostrar_resultados_html3.PNG)|
+|-----------------|
+|Figura 17. Resúmenes de los Resultados.|
+
+Además de enseñar un resumen rápido de los resultados se puede observar los resultados de cada pregunta, mostrando en cada una de ellas el número de participantes que seleccionaron esa opción y el porcentaje en relación al total.
+
+|![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/mostrar_resultados_html4.PNG)|
+|-------------|
+|Figura 18. Resultados sobre la pregunta "Edades de los Participantes"|
+
+|![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/mostrar_resultados_html6.PNG)|
+|------------|
+|Figura 19. Resultados a la pregunta "¿Conoces el escenario?"|
+
+También se puede apreciar el resumen de las preguntas genéricas en el que en una columna se pondrá la toma que más se asemeja a la descripción y en la columna de la derecha la toma que menos cumple.
+
+|![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/mostrar_resultados_html7.PNG)|
+|--------|
+|Figura 20. Resumen de las Preguntas Genéricas|
+
+Una de las representaciones que aparecen en la ISO/TS 12913-3:2019 es el diagrama que aparece en la Figura 21.
+Este diagrama es muy útil para observar si la toma es caótica, monótona o vibrante...
 
 |![Ejemplo de una representación gráfica.](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/grafico_image.PNG)|
 |----------------------|
-|Figura 6. Representación gráfica mostrada en la ISO/TS 12913-3:2019|
+|Figura 21. Representación gráfica mostrada en la ISO/TS 12913-3:2019|
 
+|![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/mostrar_resultados_html8.PNG)|
+|--------------|
+|Figura 22. Representación del diagrama de la ISO/TS 12913-3:2019 en la aplicación.|
 
 # Diario de Desarrollo.
 ## [Diario de Desarrollo 1 [23/06/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-1-23062022)
