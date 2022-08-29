@@ -142,7 +142,14 @@ A continuación, se muestra página que muestra los resultados de los Cuestionar
 |----------------------|
 |Figura 15. Página principal de "Mostar Resultados de los Cuestionarios".|
 
+Para observar los cuestionarios que se han realizado al menos una vez es necesario pulsar el botón "Cargar Resultados".
+|![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/mostrar_resultados_html2.PNG)|
+|------------|
+|Figura 16. Resúmenes de los Resultados del Cuestionario.|
+|
+Después de clickear la opción para mostrar los resultados en la tabla aparecerán ordenados dependiendo de la fecha de realización.
 
+![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/mostrar_resultados_html3.PNG)
 
 |![Ejemplo de una representación gráfica.](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/grafico_image.PNG)|
 |----------------------|
