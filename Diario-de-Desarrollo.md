@@ -124,29 +124,64 @@
 [Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/8b95d92018d594e831a50a7df7b26cc28cfef8df)
 * Creado el "functions_quiz.js" con el fin de optimizar el código y hacer más legible "index-quiz.js". 
 
-# Diario de Desarrollo 19 [17/07/2022]
-[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/69f55338082b2d3bbc141783d3b78d9afad410ff)
-[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/8b95d92018d594e831a50a7df7b26cc28cfef8df)
-* Creado el "functions_quiz.js" con el fin de optimizar el código y hacer más legible "index-quiz.js". 
+# Diario de Desarrollo 20 [20/07/2022]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/cd30977039aa8fe5b580231973eec9a093e31b06)
+* Modificado el "functions_quiz.js" para mejorar la interfaz y recogida de datos.
+* Añadido el concepto de edad y género en el "index-quiz.js".
+* Mejorada la interfaz de "quiz.html".
+* Los estilos de "style_quiz.css" mejorados.
+ 
+# Diario de Desarrollo 21 [21/07/2022]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/205444f0c2cced6234d6f8e61264de7bbd0e25bd)
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/60b328d05b52f1e17a1d01145744d4e2ebc8f591)
+* Modificado el "main.js" para buscar si el nombre de usuario está en la lista o no.
+* Mejorada la interfaz de "index.html".
+* Editado el "index.js" para que si el nombre del Escenario no está añadido el valor por defecto sea EscenarioX.
 
-# Diario de Desarrollo 19 [17/07/2022]
-[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/69f55338082b2d3bbc141783d3b78d9afad410ff)
-[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/8b95d92018d594e831a50a7df7b26cc28cfef8df)
-* Creado el "functions_quiz.js" con el fin de optimizar el código y hacer más legible "index-quiz.js". 
+# Diario de Desarrollo 22 [22/07/2022]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/205444f0c2cced6234d6f8e61264de7bbd0e25bd)
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/60b328d05b52f1e17a1d01145744d4e2ebc8f591)
+* Modificado el "quiz.html" para mejorar la estética y la arquitectura de la página.
+* Mejorar los estilos "style_Quiz.css".
+* Editado el "index-quiz.js" añadido la opción de guardar las respuestas de las preguntas sobre el escenario y sobre las grabaciones.
+* Respuestas mejoradas a través de "functions_quiz.js", añadiendo respuestas para que el "quiz.html" las muestre.
 
-# Diario de Desarrollo 19 [17/07/2022]
-[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/69f55338082b2d3bbc141783d3b78d9afad410ff)
-[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/8b95d92018d594e831a50a7df7b26cc28cfef8df)
-* Creado el "functions_quiz.js" con el fin de optimizar el código y hacer más legible "index-quiz.js". 
+# Diario de Desarrollo 23 [23/07/2022]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/14a3a70dad58b8a6238aa4abba91b0ddc26bdd0a)
+* Modificado el "functions_quiz.js" para optimizar la recogida de datos.
+* Editado el "main.js" el cual guarda el nombre del quiz en uso.
+* Modificada la plantilla "main.json".
+* Modificado el "quiz.html".
+* Creado un archivo de guardado llamado "quiz1.json".
 
-# Diario de Desarrollo 19 [17/07/2022]
-[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/69f55338082b2d3bbc141783d3b78d9afad410ff)
-[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/8b95d92018d594e831a50a7df7b26cc28cfef8df)
-* Creado el "functions_quiz.js" con el fin de optimizar el código y hacer más legible "index-quiz.js". 
+# Diario de Desarrollo 24 [28/07/2022]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/b5b4b219fd08d182fbd9f85de0e4bb237fc602b2)
+* Modificado el "index.html" para mejorar la barra de navegación.
+* Editado el "index.js" para crear una mejor barra de navegación.
+* Creado "nav_extras.js" para mejorar la barra de navegación.
+* Editado "package-lock.json".
+* Editado el "package.json" Versión 0.0.2.
+* Plantilla "main_zero.json" creada para poder resetear el archivo "main.json".
+* Creados los estilos sobre la barra de navegación creadas "styles_nav.css".
 
-# Diario de Desarrollo 19 [17/07/2022]
-[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/69f55338082b2d3bbc141783d3b78d9afad410ff)
-[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/8b95d92018d594e831a50a7df7b26cc28cfef8df)
-* Creado el "functions_quiz.js" con el fin de optimizar el código y hacer más legible "index-quiz.js". 
+# Diario de Desarrollo 25 [01/08/2022]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/221b5f6338ebfe81b83b9bb65da31e2f64863fec)
+* Modificado el "functions_quiz.js" añadida la opción de poner la fecha de realización.
+* Creado el "index_readfile.js" usado para la opción de mostrar resultados.
+* Editado el "main.js".
+* Editado "quiz1.json".
+* Editado el "read_File.html".
 
+# Diario de Desarrollo 26 [06/08/2022]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/790f2e001abce81c28b7a4043a2689cab021dfe6)
+* Modificado el "functions_quiz.js" añadida la opción de poner el nombre.
+* Añadido el diagrama "diagrama400.png".
+* Editado el "index-quiz.js".
+* Editado "index_readfile.js" para que genere el diagrama de la ISO.
+* Editado el "quiz1.json".
+* Editado el "read_file.html" para que muestre el diagrama.
+* Editado el "style.css" para que el estilo del canvas sea óptimo.
 
+# Diario de Desarrollo 27 [08/08/2022]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/368c2407d91c8d8e464033f08489659269292438)
+* Modificado el "functions_quiz.js" mejorando la forma en la que guarda la fecha.
