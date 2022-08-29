@@ -123,3 +123,30 @@
 [Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/69f55338082b2d3bbc141783d3b78d9afad410ff)
 [Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/8b95d92018d594e831a50a7df7b26cc28cfef8df)
 * Creado el "functions_quiz.js" con el fin de optimizar el código y hacer más legible "index-quiz.js". 
+
+# Diario de Desarrollo 19 [17/07/2022]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/69f55338082b2d3bbc141783d3b78d9afad410ff)
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/8b95d92018d594e831a50a7df7b26cc28cfef8df)
+* Creado el "functions_quiz.js" con el fin de optimizar el código y hacer más legible "index-quiz.js". 
+
+# Diario de Desarrollo 19 [17/07/2022]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/69f55338082b2d3bbc141783d3b78d9afad410ff)
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/8b95d92018d594e831a50a7df7b26cc28cfef8df)
+* Creado el "functions_quiz.js" con el fin de optimizar el código y hacer más legible "index-quiz.js". 
+
+# Diario de Desarrollo 19 [17/07/2022]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/69f55338082b2d3bbc141783d3b78d9afad410ff)
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/8b95d92018d594e831a50a7df7b26cc28cfef8df)
+* Creado el "functions_quiz.js" con el fin de optimizar el código y hacer más legible "index-quiz.js". 
+
+# Diario de Desarrollo 19 [17/07/2022]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/69f55338082b2d3bbc141783d3b78d9afad410ff)
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/8b95d92018d594e831a50a7df7b26cc28cfef8df)
+* Creado el "functions_quiz.js" con el fin de optimizar el código y hacer más legible "index-quiz.js". 
+
+# Diario de Desarrollo 19 [17/07/2022]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/69f55338082b2d3bbc141783d3b78d9afad410ff)
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/8b95d92018d594e831a50a7df7b26cc28cfef8df)
+* Creado el "functions_quiz.js" con el fin de optimizar el código y hacer más legible "index-quiz.js". 
+
+
