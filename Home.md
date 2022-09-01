@@ -21,7 +21,7 @@
 
 # Versión Alpha
 
-* Actualmente existe una versión Alpha la cual se puede descargar en este enlace 
+* Actualmente existe una versión Alpha la cual se puede descargar en este enlace [Descargar archivo](https://github.com/SalcedoManuel/Paisajes-Sonoros/raw/main/Soundscape%20App%20Alpha%20Portable%20Version.rar)
 
 # Información técnica usada.
 > La información técnica usada consiste en los estándares o normas empleadas para la creación de la aplicación.
