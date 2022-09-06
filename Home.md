@@ -21,7 +21,7 @@
 
 # Versión Alpha
 
-* Actualmente existe una versión Alpha la cual se puede descargar en este enlace: [Descargar archivo](https://drive.google.com/file/d/1RScCt8cpPkZJNLv7rkdKFpTQARPn8PG5/view?usp=sharing)
+* Actualmente existe una versión Alpha la cual se puede descargar en este enlace: [Descargar archivo](https://drive.google.com/file/d/1p0cClKFx55HjcDgr9E_vb2fUVNmZYXZD/view?usp=sharing)
 
 # Información técnica usada.
 > La información técnica usada consiste en los estándares o normas empleadas para la creación de la aplicación.
