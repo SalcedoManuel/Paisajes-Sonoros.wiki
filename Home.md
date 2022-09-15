@@ -182,6 +182,38 @@ Este diagrama es muy útil para observar si la toma es caótica, monótona o vib
 |----------------------|
 |Figura 21. Representación gráfica mostrada en la ISO/TS 12913-3:2019|
 
+## ¿Cómo se calcula el diagrama?
+
+Pues siguiendo lo enunciado en la ISO/TS 12913-3 el diagrama es una representación de dos fórmulas.
+>*FÓRMULA A*: Pleasantness = (pleasant - annoying) + cos(45º)x(calm - chaotic) + cos(45º)x(vibrant - monotonous)
+>
+>*FÓRMULA B*: Eventfulness = (eventful - uneventful) + cos(45º)x(chaotic - calm) + cos(45º)x(vibrant - monotonous)
+
+Después del cálculo se obtendrá un valor el cuál habrá que normalizar, para ello se procede a dividir cada valor de cada fórmula por el valor máximo que puede obtener de cada fórmula que es *1+√2*.
+
+Ahora que se posee el valor de cada fórmula hay que averiguar a que cuadrante pertenece ese valor, si al cuadrante "Vibrante", al cuadrante "Calma", al cuadrante "Monótono" o al cuadrante "Caótico".
+
+**¿Cómo sabemos a qué cuadrante pertenece?**
+
+Para saberlo se debe comparar los valores antagonistas principales. Estos valores son: 
+>Eventful
+>
+>Uneventful
+>
+>Pleasant
+>
+>Annoying
+
+Si el valor de Eventful es mayor que el valor de Uneventful y el valor de Annoying es mayor al valor de Pleasant el valor está en el cuadrante de arriba a la izquierda.
+
+Si el valor de Eventful es mayor que el valor de Uneventful y el valor de Pleasant es mayor al valor de Annoying el valor está en el cuadrante de arriba a la derecha.
+
+Si el valor de Uneventful es mayor que el valor de Eventful y el valor de Pleasant es mayor al valor de Annoying el valor está en el cuadrante de abajo a la derecha.
+
+Si el valor de Uneventfull es mayor que el valor de Eventful y el valor de Annoying es mayor al valor de Pleasant el valor está en el cuadrante de abajo a la izquierda.
+
+Conociendo el cuadrante correspondiente se calcula el ángulo que forma la componente Pleasantness y la componente Eventfulness a través de la arcotangente. Este ángulo se multiplica con los puntos normalizados
+
 |![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/mostrar_resultados_html8.PNG)|
 |--------------|
 |Figura 22. Representación del diagrama de la ISO/TS 12913-3:2019 en la aplicación.|
