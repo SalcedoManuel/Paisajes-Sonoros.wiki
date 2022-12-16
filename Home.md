@@ -32,7 +32,14 @@
 # ¿Cómo funciona la aplicación?
 > ***La aplicación está actualmente en desarrollo. Por lo tanto, las referencias que se hagan en este apéndice pueden ser alteradas con el paso del tiempo.***
 
-|![Página provisional](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/index_html.PNG)|
+Nada más ejecutar el programa aparecerá ante el usuario el menú sin estar en modo administrador. De esta forma el usuario que se descargue la app tendrá más sencillo el poder realizar el cuestionario que quiera al haber solo una opción disponible  
+
+|![Página provisional](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/menu_principal_sin_modo_admin.PNG)|
+|----------------------|
+|Figura 1. Página inicial de la Aplicación sin el Modo Administración.|
+
+
+|![Página provisional](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/26418cf0e97ffc473ba5428664937d3369e36abd#diff-bc41ed05652d4a5825b862c1f183cc6dafcd91d429ac073ffbd27f327c872320)|
 |----------------------|
 |Figura 1. Página inicial de la Aplicación|
 
