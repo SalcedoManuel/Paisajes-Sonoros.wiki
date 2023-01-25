@@ -2,7 +2,7 @@
 
 # Índice
 > * [Introducción](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/_new#:~:text=%C3%8Dndice-,Introducci%C3%B3n,-Informaci%C3%B3n%20t%C3%A9cnica%20usada)
-> * [Versión Alpha](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki#versi%C3%B3n-alpha)
+> * [Versión Beta](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki#versi%C3%B3n-alpha)
 > * [Información técnica usada.](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/_new#:~:text=%C3%8Dndice-,Introducci%C3%B3n,-Informaci%C3%B3n%20t%C3%A9cnica%20usada)
 > * [¿Cómo funciona la Aplicación?](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Paisajes-Sonoros-Wiki#c%C3%B3mo-funciona-la-aplicaci%C3%B3n)
 > * [Diario de Desarrollo.](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Paisajes-Sonoros-Wiki#diario-de-desarrollo)
@@ -19,9 +19,18 @@
 
 * Esta aplicación está desarrollada gracias a un paquete de **node.js** llamado ***Electron*** el cuál permite crear aplicaciones de escritorio con interfaces gráficas usando las mismas tecnologías que se usan para la creación de las páginas web: **HTML, Javascript y CSS**. Estas aplicaciones son multiplataforma garantizando que se puedan usar en los sistemas operativos **Windows, Linux y macOS **.
 
-# Versión Alpha
+# Versión Beta
 
-* Actualmente existe una versión Alpha la cual se puede descargar en este enlace: [Descargar archivo](https://drive.google.com/file/d/1p0cClKFx55HjcDgr9E_vb2fUVNmZYXZD/view?usp=sharing)
+* Actualmente existe una versión Beta la cual se puede descargar en este enlace: [Descargar archivo](https://drive.google.com/file/d/15KhWuDUpPzqm5JRlcGWhXSgtYWHr3gqe/view?usp=sharing)
+
+* Se han creado dos versiones de cuestionarios online. El primero el contenido es solo de Audio y en el otro el contenido es de audio más apoyo visual.
+
+**Cuestionario SOLO AUDIO:
+>[Cuestionario SOLO AUDIO](https://raw.githubusercontent.com/SalcedoManuel/Paisajes-Sonoros/main/resources/quiz_files/Online-Audio.json)
+
+**Cuestionario AUDIO Y VÍDEO:
+>[Cuestionario AUDIO+VIDEO](https://raw.githubusercontent.com/SalcedoManuel/Paisajes-Sonoros/main/resources/quiz_files/Online-Video.json)
+
 
 # Información técnica usada.
 > La información técnica usada consiste en los estándares o normas empleadas para la creación de la aplicación.
