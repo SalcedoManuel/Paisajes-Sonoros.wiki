@@ -21,7 +21,7 @@
 
 # Versión Beta
 
-* Actualmente existe una versión Beta la cual se puede descargar en este enlace: [Descargar archivo](https://drive.google.com/file/d/15KhWuDUpPzqm5JRlcGWhXSgtYWHr3gqe/view?usp=sharing)
+* Actualmente existe una versión Beta la cual se puede descargar en este enlace: [Descargar archivo](https://drive.google.com/file/d/1xIjBiPll14490s7ourG2unhoUeCHHl5k/view?usp=sharing)
 
 * Se han creado dos versiones de cuestionarios online. El primero el contenido es solo de Audio y en el otro el contenido es de audio más apoyo visual.
 
