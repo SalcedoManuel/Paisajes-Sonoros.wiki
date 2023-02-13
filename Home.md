@@ -17,7 +17,7 @@
 
 * Después de que el encuestado acabe de responder a todas las preguntas y decida terminar el cuestionario, la aplicación guarda la información recogida en un archivo para su posterior análisis. 
 
-* Esta aplicación está desarrollada gracias a un paquete de **node.js** llamado ***Electron*** el cuál permite crear aplicaciones de escritorio con interfaces gráficas usando las mismas tecnologías que se usan para la creación de las páginas web: **HTML, Javascript y CSS**. Estas aplicaciones son multiplataforma garantizando que se puedan usar en los sistemas operativos **Windows, Linux y macOS **.
+* Esta aplicación está desarrollada gracias a un paquete de **node.js** llamado ***Electron*** el cuál permite crear aplicaciones de escritorio con interfaces gráficas usando las mismas tecnologías que se usan para la creación de las páginas web: **HTML, Javascript y CSS**. Esta aplicación por ahora NO es multiplataforma garantizando de momento que se puede usar en el sistema operativo **Windows**.
 
 # Versión Beta
 
