@@ -21,7 +21,7 @@
 
 # Versión para Windows y Linux
 
-* A continuación se muestra el enlace para descargar la versión de Windows: [Descargar archivo](https://drive.google.com/file/d/1dZNDT6g1b7W96Ub0SucAA3GNxXzwEJP_/view?usp=share_link)
+* A continuación se muestra el enlace para descargar la versión de Windows: [Descargar archivo](https://drive.google.com/file/d/1k3QUy5WkDqGxpIiXzLPgqOSsLq4yndJJ/view?usp=sharing)
 
 * En cambio, si se desea la versión de Linux, pulse aquí [Descargar archivo](https://drive.google.com/file/d/1dU7R4nT4_KijVsCHRGurw6ZKQkL0vMub/view?usp=sharing)
 
