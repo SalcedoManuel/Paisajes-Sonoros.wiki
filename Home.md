@@ -19,9 +19,11 @@
 
 * Esta aplicación está desarrollada gracias a un paquete de **node.js** llamado ***Electron*** el cuál permite crear aplicaciones de escritorio con interfaces gráficas usando las mismas tecnologías que se usan para la creación de las páginas web: **HTML, Javascript y CSS**. Esta aplicación por ahora NO es multiplataforma garantizando de momento que se puede usar en el sistema operativo **Windows**.
 
-# Versión Beta
+# Versión para Windows y Linux
 
-* Actualmente existe una versión Beta la cual se puede descargar en este enlace: [Descargar archivo](https://drive.google.com/file/d/1dZNDT6g1b7W96Ub0SucAA3GNxXzwEJP_/view?usp=share_link)
+* A continuación se muestra el enlace para descargar la versión de Windows: [Descargar archivo](https://drive.google.com/file/d/1dZNDT6g1b7W96Ub0SucAA3GNxXzwEJP_/view?usp=share_link)
+
+* En cambio, si se desea la versión de Linux, pulse aquí [Descargar archivo](https://drive.google.com/file/d/1dU7R4nT4_KijVsCHRGurw6ZKQkL0vMub/view?usp=sharing)
 
 * Se han creado dos versiones de cuestionarios online. El primero el contenido es solo de Audio y en el otro el contenido es de audio más apoyo visual.
 
