@@ -33,12 +33,12 @@
 * Se han creado dos versiones de cuestionarios online. El primero el contenido es solo de Audio y en el otro el contenido es de audio más apoyo visual.
 
 ## Cuestionario SOLO AUDIO:
-* Pulse en en enlace de abajo para abrir el fichero JSON del cuestionario. Para introducirlo en la aplicación solo tendrá que copiar la URL y pegarla en la aplicación en la sección asignada para ello y luego SoundscapeApp se encargará de todo.
+* Pulse en el enlace de abajo para abrir el fichero JSON del cuestionario. Para introducirlo en la aplicación solo tendrá que copiar la URL y pegarla en la aplicación en la sección asignada para ello y luego SoundscapeApp se encargará de todo.
 
 >[Cuestionario SOLO AUDIO](https://raw.githubusercontent.com/SalcedoManuel/Paisajes-Sonoros/main/resources/quiz_files/Online-Audio.json)
 
 ## Cuestionario AUDIO Y VÍDEO:
-* Pulse en en enlace de abajo para abrir el fichero JSON del cuestionario. Para introducirlo en la aplicación solo tendrá que copiar la URL y pegarla en la aplicación en la sección asignada para ello y luego SoundscapeApp se encargará de todo.
+* Pulse en el enlace de abajo para abrir el fichero JSON del cuestionario. Para introducirlo en la aplicación solo tendrá que copiar la URL y pegarla en la aplicación en la sección asignada para ello y luego SoundscapeApp se encargará de todo.
 >[Cuestionario AUDIO+VIDEO](https://raw.githubusercontent.com/SalcedoManuel/Paisajes-Sonoros/main/resources/quiz_files/Online-Video.json)
 
 
