@@ -85,7 +85,8 @@ A continuación se muestran las tres funciones principales.
 | Figura 5. Se muestra la sección "Crear tu Cuestionario" |
 
 > * En el primer punto se debe añadir el nombre del Cuestionario de forma que se pueda distinguir cada cuestionario. 
-> * En el segundo punto aparecen dos opciones desplegables, en la de la izquierda (desplegada) se pulsará sobre el número que marque cuántos paisajes sonoros habrá. En la segunda opción aparece los sistemas de grabación o el número de grabaciones que se harán por cada lugar. Ambos valores se mostrarán de inicio como el de la derecha sin desplegar, solo cuando se sitúa el ratón por encima de uno de ellos se muestran la opciones. Se decidió de origen capar tanto el número de lugares como las grabaciones por lugar a **3** cada uno. Esto hace solo sea necesario como máximo introducir 9 archivos de audio y de apoyo visual.
+> * En el segundo punto se introduce si los recursos serán online o serán ficheros en local.
+> * En el tercer punto aparecen dos opciones desplegables, en la de la izquierda (desplegada) se pulsará sobre el número que marque cuántos paisajes sonoros habrá. En la segunda opción aparece los sistemas de grabación o el número de grabaciones que se harán por cada lugar. Ambos valores se mostrarán de inicio como el de la derecha sin desplegar, solo cuando se sitúa el ratón por encima de uno de ellos se muestran la opciones. Se decidió de origen capar tanto el número de lugares como las grabaciones por lugar a **3** cada uno. Esto hace solo sea necesario como máximo introducir 9 archivos de audio y de apoyo visual.
 >* Después de introducir todos los valores (Si no se modifica el valor de lugares, no se pasa al siguiente paso) se pulsa el botón "Iniciar recogida de archivos".
 
 |![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html4.PNG)|
@@ -94,13 +95,13 @@ A continuación se muestran las tres funciones principales.
 |---------------|
 |![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html7.PNG)|
 |----------------------------------------------------------------|
-| Figura 5. Se muestra la apariencia de la recogida de archivos. |
+| Figura 6. Se muestra la apariencia de la recogida de archivos. |
 
->* Después de haber seleccionado la opción para iniciar este proceso se activa alguna de las opciones que muestra en la Figura 5.
+* Después de haber seleccionado la opción para iniciar este proceso se activa alguna de las opciones que muestra en la Figura 5.
 
->* De esta forma el usuario puede asignar fácilmente cada archivo a cada escenario. Además, el usuario deberá introducir el nombre de cada escenario de forma que a la hora de realizar el test el usuario tenga mayor facilidad para resolverlo al saber a que escenario corresponde cada audio. Si los archivos introducidos son correctos tanto en número como en el formato aparecerá un "tick" verde de forma que el usuario pueda ver que todo está correcto. En el formato de la parte "Videos" se admite tanto imágenes como videos.
+* De esta forma el usuario puede asignar fácilmente cada archivo a cada escenario. Además, el usuario deberá introducir el nombre de cada escenario de forma que a la hora de realizar el test el usuario tenga mayor facilidad para resolverlo al saber a que escenario corresponde cada audio. Si los archivos introducidos son correctos tanto en número como en el formato aparecerá un "tick" verde de forma que el usuario pueda ver que todo está correcto. En el formato de la parte "Videos" se admite tanto imágenes como videos.
 
->*  A continuación se muestra como quedaría si se hubiesen introducido todos los ficheros correctamente.
+*  A continuación se muestra como quedaría si se hubiesen introducido todos los ficheros correctamente.
 
 
 |![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html9.PNG)|
