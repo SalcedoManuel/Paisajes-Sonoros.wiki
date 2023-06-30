@@ -112,7 +112,7 @@ Una vez iniciado el proceso de recogida se puede volver un paso atrás a través
 | Figura 7. Ejemplo de una recogida de ficheros de 3 Escenarios y un sistema de grabación |
 
 
->* Después de introducir los archivos, en la parte inferior de la página se puede apreciar que aparecen las preguntas que el usuario tendrá que responder a su vez. Esto facilita a que el creador del cuestionario pueda adaptar tanto los contenidos multimedia a las preguntas. El usuario deberá rellenar la primer pregunta de la parte 4 con el lugar de estudio y la zona de estudio.
+>* Después de introducir los archivos, en la parte inferior de la página se puede apreciar que aparecen las preguntas que el usuario tendrá que responder. Esto facilita a que el creador del cuestionario pueda adaptar tanto los contenidos multimedia a las preguntas. El usuario deberá rellenar la primera pregunta de la parte 4 con el lugar de estudio y la zona de estudio.
 
 | ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html8.PNG) |
 |-----------------------------------------------------|
@@ -133,7 +133,6 @@ Una vez iniciado el proceso de recogida se puede volver un paso atrás a través
 
 > * La opción de la derecha "Buscar Cuestionarios Creados" muestra todos los cuestionarios ya creados y que son aptos para ser rellenados. Luego el usuario selecciona el cuestionario que quiera hacer.
 | ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_tu_cuestionario_html10.PNG) |
-|-----------------------------------------------------|
 | Figura 10. Espacio para introducir el link al Cuestionario Online |
    
 | ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_un_cuestionario_html2.PNG) |
