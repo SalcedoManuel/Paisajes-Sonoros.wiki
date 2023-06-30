@@ -28,6 +28,7 @@
 * A continuación se muestra el enlace para descargar la versión de **Windows**: [Descargar archivo](https://drive.google.com/file/d/1k3QUy5WkDqGxpIiXzLPgqOSsLq4yndJJ/view?usp=sharing)
 
 * En cambio, si se desea la versión de **Linux**, pulse aquí [Descargar archivo](https://drive.google.com/file/d/1dU7R4nT4_KijVsCHRGurw6ZKQkL0vMub/view?usp=sharing)
+* Para acceder a los cuestionarios en web pulse [aquí](https://paisajessonoros.github.io/)
 
 * Se han creado dos versiones de cuestionarios online. El primero el contenido es solo de Audio y en el otro el contenido es de audio más apoyo visual.
 
