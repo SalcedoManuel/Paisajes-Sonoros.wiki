@@ -17,7 +17,7 @@
 
 * Después de que el encuestado acabe de responder a todas las preguntas y decida terminar el cuestionario, la aplicación guarda la información recogida en un archivo para su posterior análisis. 
 
-* Esta aplicación está desarrollada gracias a un paquete de **node.js** llamado ***Electron*** el cuál permite crear aplicaciones de escritorio con interfaces gráficas usando las mismas tecnologías que se usan para la creación de las páginas web: **HTML, Javascript y CSS**. Esta aplicación por ahora NO es multiplataforma garantizando de momento que se puede usar en el sistema operativo **Windows**.
+* Esta aplicación está desarrollada gracias a un paquete de **node.js** llamado ***Electron*** el cuál permite crear aplicaciones de escritorio con interfaces gráficas usando las mismas tecnologías que se usan para la creación de las páginas web: **HTML, Javascript y CSS**. Esta aplicación es multiplataforma garantizando de momento que se puede usar en el sistema operativo **Windows** y **Linux**.
 
 * Si el usuario detecta cualquier error y desea compartirlo para mejorar el desarrollo futuro de la aplicación se recomienda abrir una incidencia (_new issue_) en este enlace: [Inciencias](https://github.com/SalcedoManuel/Paisajes-Sonoros/issues) y marcar como etiqueta la opción _bug_. 
 
