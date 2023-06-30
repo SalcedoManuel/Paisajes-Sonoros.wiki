@@ -84,11 +84,11 @@ A continuación se muestran las tres funciones principales.
 |--------------------------------------------------------------------------------------------|
 | Figura 5. Se muestra la sección "Crear tu Cuestionario" |
 
-**  En el primer punto se debe añadir el nombre del Cuestionario de forma que se pueda distinguir cada cuestionario. 
+* En el primer punto se debe añadir el nombre del Cuestionario de forma que se pueda distinguir cada cuestionario. 
 
-** En el segundo punto se introduce si los recursos serán online o serán ficheros en local.
+*  En el segundo punto se introduce si los recursos serán online o serán ficheros en local.
 
-** En el tercer punto aparecen dos opciones desplegables, en la de la izquierda (desplegada) se pulsará sobre el número que marque cuántos paisajes sonoros habrá. En la segunda opción aparece los sistemas de grabación o el número de grabaciones que se harán por cada lugar. Ambos valores se mostrarán de inicio como el de la derecha sin desplegar, solo cuando se sitúa el ratón por encima de uno de ellos se muestran la opciones. Se decidió de origen capar tanto el número de lugares como las grabaciones por lugar a **3** cada uno. Esto hace solo sea necesario como máximo introducir 9 archivos de audio y de apoyo visual.
+* En el tercer punto aparecen dos opciones desplegables, en la de la izquierda (desplegada) se pulsará sobre el número que marque cuántos paisajes sonoros habrá. En la segunda opción aparece los sistemas de grabación o el número de grabaciones que se harán por cada lugar. Ambos valores se mostrarán de inicio como el de la derecha sin desplegar, solo cuando se sitúa el ratón por encima de uno de ellos se muestran la opciones. Se decidió de origen capar tanto el número de lugares como las grabaciones por lugar a **3** cada uno. Esto hace solo sea necesario como máximo introducir 9 archivos de audio y de apoyo visual.
 >* Después de introducir todos los valores (Si no se modifica el valor de lugares, no se pasa al siguiente paso) se pulsa el botón "Iniciar recogida de archivos".
 Una vez iniciado el proceso de recogida se puede volver un paso atrás a través del botón "Modificar número de audios". Como se puede pareciar en la Figura 6.
 
@@ -108,14 +108,14 @@ Una vez iniciado el proceso de recogida se puede volver un paso atrás a través
 
 |![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html9.PNG)|
 |-------------------|
-| Figura 6. Ejemplo de una recogida de ficheros de 3 Escenarios y un sistema de grabación |
+| Figura 7. Ejemplo de una recogida de ficheros de 3 Escenarios y un sistema de grabación |
 
 
->* Después de introducir los archivos, en la parte inferior de la página se puede apreciar que aparecen las preguntas que el usuario tendrá que responder a su vez. Esto facilita a que el creador del cuestionario pueda adaptar tanto los contenidos multimedia a las preguntas.
+>* Después de introducir los archivos, en la parte inferior de la página se puede apreciar que aparecen las preguntas que el usuario tendrá que responder a su vez. Esto facilita a que el creador del cuestionario pueda adaptar tanto los contenidos multimedia a las preguntas. El usuario deberá rellenar la primer pregunta de la parte 4 con el lugar de estudio y la zona de estudio.
 
 | ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/crear_tu_cuestionario_html8.PNG) |
 |-----------------------------------------------------|
-| Figura 7. Preguntas del Cuestionario |
+| Figura 8. Preguntas del Cuestionario |
 
 > * Después se pulsa el botón de "Finalizar", acabando con la creación del test.
 
@@ -123,62 +123,82 @@ Una vez iniciado el proceso de recogida se puede volver un paso atrás a través
 
 | ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_un_cuestionario_html.PNG) |
 |-----------------------------------------------------|
-| Figura 8. Opciones del Cuestionario |
+| Figura 9. Opciones del Cuestionario |
 
-> * La opción de la izquierda "Iniciar Recogida de Datos" comienza el cuestionario que ya se ha elegido anteriormente. En caso de no haber hecho ninguno antes no se activará esta función al no haber ninguno hecho.
+| ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_un_cuestionario_html10.PNG) |
+|-----------------------------------------------------|
+| Figura 10. Opciones del Cuestionario Online |
+
+> * La opción de la izquierda sirve para introducir las direcciones de los cuestionarios online pudiendo introducir un cuestionario ajeno sin necesidad de descargar nada (ya lo hace la aplicación por nosotros).
+
+> * La opción del centro "Iniciar Recogida de Datos" comienza el cuestionario que ya se ha elegido anteriormente. En caso de no haber hecho ninguno antes no se activará esta función al no haber ninguno hecho.
 
 > * La opción de la derecha "Buscar Cuestionarios Creados" muestra todos los cuestionarios ya creados y que son aptos para ser rellenados. Luego el usuario selecciona el cuestionario que quiera hacer.
    
 | ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_un_cuestionario_html2.PNG) |
 |-----------------------------------------------------|
-| Figura 9. Opciones del Cuestionario y los cuestionarios válidos para rellenar |
+| Figura 11. Opciones del Cuestionario y los cuestionarios válidos para rellenar |
 
 Luego de haber seleccionado el Cuestionario se muestran las preguntas generales al participante:
 | ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_un_cuestionario_html3.PNG) |
 |-----------------------------------------------------|
-| Figura 10. Preguntas Generales del Cuestionario |
+| Figura 12. Preguntas Generales del Cuestionario |
 
-> * Como se puede apreciar en la pregunta ¿Tienes problemas auditivos? la opción "Sí" aparece con un punto rojo, esto es debido a que si esta opción se queda marcada el cuestionario se acaba al no poder participar personas con problemas auditivos. Después de seleccionar correctamente las respuestas se pasa a las preguntas sobre el escenario.  
+| ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_un_cuestionario_html3-1.PNG) |
+|-----------------------------------------------------|
+| Figura 13. Instrucciones para rellenar el cuestionario |
+
+> * Como se puede apreciar aparece en la imagen de la Figura 12 el código QR sirve para facilitar el descargar la aplicación. El usuario podrá introducir la puntuación de manera manual o usando las flechas.
 
 | ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_un_cuestionario_html4.PNG) |
 |-----------------------------------------------------|
-| Figura 11. Preguntas sobre el Escenario |
+| Figura 14. Preguntas sobre el Escenario |
 
-Luego de las preguntas sobre el escenario se pasan a las preguntas sobre las grabaciones. En este apartado aparecen los contenidos auditivos y multimedia con sus respectivas preguntas.
+Luego de las preguntas sobre el escenario se pasan a las preguntas sobre las grabaciones. En este apartado aparecen los contenidos auditivos y multimedia con sus respectivas preguntas. En la Figura 15 se puede observar los audios de apoyo y para escucharlos es muy fácil, pulsar en la flecha o en las palabras y luego pulsar al botón de play.
 
 | ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_un_cuestionario_html5.PNG) |
 |-----------------------------------------------------|
-| Figura 11. Preguntas sobre los sistemas de grabación|
+| Figura 15. Audios de apoyo|
+| ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_un_cuestionario_html7.PNG) |
+|-----------------------------------------------------|
+| Figura 16. Audios de apoyo desplegados|
 
-Al acabar de rellenar todas las preguntas sobre los lugares y sobre las grabaciones llegan las preguntas genéricas sobre las tomas. En ella como se puede ver en la Figura 12 hay que ordenar cada una de las tomas en función de los enunciados de las preguntas.
+Al acabar de rellenar todas las preguntas sobre los lugares y sobre las grabaciones llegan las preguntas sobre la relación del encuestado con el escenario o el entorno. En ella como se puede ver en la Figura 17 están las dos preguntas que hablan sobre ello, incluida la "modificada".
 
 | ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_un_cuestionario_html6.PNG) |
 |-----------------------------------------------------|
-| Figura 12. Preguntas genéricas|
+| Figura 17. Preguntas genéricas|
 
 > * En caso de no haber marcado correctamente algunas de las preguntas la APP te mandará un mensaje emergente indicando cuales no se han rellenado de manera satisfactoria.
 
-| ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_un_cuestionario_html7.PNG) |
-|-----------------------------------------------------|
-| Figura 13. Mensaje emergente|
+Finalmente se podrá dar al botón de finalizar para acabar el cuestionario. A continuación aparecerá lo mostrado en la Figura 18.
 
-Finalmente se podrá dar al botón de finalizar para acabar el cuestionario. A continuación aparecerá esta página.
+> * Como bien aparece ahí el botón "Exportar fichero" sirve para extraer el fichero y no guardarlo en la propia aplicación. Es muy útil si lo que se desea es hacer solo un cuestionario.
+
+> * La otra opción se encarga de almacenarlo en la app juntándolos con todos aquellos que pertenezcan a este cuestionario.
+
+Una vez seleccionado una de las dos opciones se da por cerrado completamente el rellenado del cuestionario.
 
 | ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_un_cuestionario_html8.PNG) |
 |-----------------------------------------------------|
-| Figura 14. Página de Cuestionario rellenado satisfactoriamente|
+| Figura 18. Página de Cuestionario rellenado satisfactoriamente y esperando a ser como será guardado|
 
 7. **Mostrar Resultados**: El objetivo de esta parte es la de enseñar los datos recogidos para facilitar su posterior análisis de forma que la aplicación cumpla su función de facilitar la recogida y el análisis de los datos. La propia ISO/TS 12913-3:2019(E) muestra como deben ser las representaciones gráficas de los resultados.
 
 A continuación, se muestra página que muestra los resultados de los Cuestionarios.
 |![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/mostrar_resultados_html.PNG)|
 |----------------------|
-|Figura 15. Página principal de "Mostar Resultados de los Cuestionarios".|
+|Figura 20. Página principal de "Mostar Resultados de los Cuestionarios".|
 
 Para observar los cuestionarios que se han realizado al menos una vez es necesario pulsar el botón "Cargar Resultados".
 |![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/mostrar_resultados_html2.PNG)|
 |------------|
-|Figura 16. Cargar los Resultados del Cuestionario.|
+|Figura 21. Cargar los Resultados del Cuestionario.|
+
+Para observar los cuestionarios que se han realizado al menos una vez es necesario pulsar el botón "Cargar Resultados".
+|![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/mostrar_resultados_html2.PNG)|
+|------------|
+|Figura 22. Cargar los Resultados del Cuestionario.|
 
 
 Después de clickear la opción para mostrar los resultados en la tabla aparecerán ordenados dependiendo de la fecha de realización.
