@@ -125,7 +125,7 @@ Una vez iniciado el proceso de recogida se puede volver un paso atrás a través
 |-----------------------------------------------------|
 | Figura 9. Opciones del Cuestionario |
 
-| ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_un_cuestionario_html10.PNG) |
+| ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_tu_cuestionario_html10.PNG) |
 |-----------------------------------------------------|
 | Figura 10. Opciones del Cuestionario Online |
 
