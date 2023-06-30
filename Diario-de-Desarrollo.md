@@ -324,3 +324,11 @@
 [Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/3386bd523d01ab24e8793a841f486b610a3a14a1)
 
 * Corrección de los errores quede SetAdminMode.js y de Navigation.js
+
+# Diario de Desarrollo 52 [7/5/2023]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/18f597399b676b5b397dc12fb1e1a6c6b7db4e3a)
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/8e9bceed5613797b24ab3bc65354cd02ff1063eb)
+
+* Adaptado para que funcione también en Linux y Windows-> Multiplataforma.
+* Versión 1.2.5.
+
