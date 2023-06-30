@@ -125,15 +125,15 @@ Una vez iniciado el proceso de recogida se puede volver un paso atrás a través
 |-----------------------------------------------------|
 | Figura 9. Opciones del Cuestionario |
 
-| ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_tu_cuestionario_html10.PNG) |
-|-----------------------------------------------------|
-| Figura 10. Opciones del Cuestionario Online |
 
 > * La opción de la izquierda sirve para introducir las direcciones de los cuestionarios online pudiendo introducir un cuestionario ajeno sin necesidad de descargar nada (ya lo hace la aplicación por nosotros).
 
 > * La opción del centro "Iniciar Recogida de Datos" comienza el cuestionario que ya se ha elegido anteriormente. En caso de no haber hecho ninguno antes no se activará esta función al no haber ninguno hecho.
 
 > * La opción de la derecha "Buscar Cuestionarios Creados" muestra todos los cuestionarios ya creados y que son aptos para ser rellenados. Luego el usuario selecciona el cuestionario que quiera hacer.
+| ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_tu_cuestionario_html10.PNG) |
+|-----------------------------------------------------|
+| Figura 10. Espacio para introducir el link al Cuestionario Online |
    
 | ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_un_cuestionario_html2.PNG) |
 |-----------------------------------------------------|
