@@ -2,7 +2,7 @@
 
 # Índice
 > * [Introducción](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/_new#:~:text=%C3%8Dndice-,Introducci%C3%B3n,-Informaci%C3%B3n%20t%C3%A9cnica%20usada)
-> * [Versión para Windows y Linux](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki#versi%C3%B3n-beta)
+> * [Versión para Windows y Linux](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki#versi%C3%B3n-para-windows-y-linux)
 > * [Información técnica usada.](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/_new#:~:text=%C3%8Dndice-,Introducci%C3%B3n,-Informaci%C3%B3n%20t%C3%A9cnica%20usada)
 > * [¿Cómo funciona la Aplicación?](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Paisajes-Sonoros-Wiki#c%C3%B3mo-funciona-la-aplicaci%C3%B3n)
 > * [Diario de Desarrollo.](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Paisajes-Sonoros-Wiki#diario-de-desarrollo)
@@ -25,9 +25,9 @@
 
 # Versión para Windows y Linux
 
-* A continuación se muestra el enlace para descargar la versión de Windows: [Descargar archivo](https://drive.google.com/file/d/1k3QUy5WkDqGxpIiXzLPgqOSsLq4yndJJ/view?usp=sharing)
+* A continuación se muestra el enlace para descargar la versión de **Windows**: [Descargar archivo](https://drive.google.com/file/d/1k3QUy5WkDqGxpIiXzLPgqOSsLq4yndJJ/view?usp=sharing)
 
-* En cambio, si se desea la versión de Linux, pulse aquí [Descargar archivo](https://drive.google.com/file/d/1dU7R4nT4_KijVsCHRGurw6ZKQkL0vMub/view?usp=sharing)
+* En cambio, si se desea la versión de **Linux**, pulse aquí [Descargar archivo](https://drive.google.com/file/d/1dU7R4nT4_KijVsCHRGurw6ZKQkL0vMub/view?usp=sharing)
 
 * Se han creado dos versiones de cuestionarios online. El primero el contenido es solo de Audio y en el otro el contenido es de audio más apoyo visual.
 
