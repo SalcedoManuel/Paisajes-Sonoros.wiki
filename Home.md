@@ -13,11 +13,15 @@
 
 * El objetivo principal de esta aplicación es la de **recoger los resultados de los cuestionarios sobre Paisajes Sonoros**. Además de la aplicación, existirá una página web por si algún sistema operativo no soporta la "***app***" de forma  que se pueda realizar la encuesta.
 
-* Estos cuestionarios consisten en escuchar uno o varios audios y responder a las preguntas generadas por la aplicación. Estos audios deben ir acompañados de apoyo visual.
+* Estos cuestionarios consisten en escuchar uno o varios audios y responder a las preguntas generadas por la aplicación. Estos audios deben ir acompañados de apoyo visual aunque este apoyo puede ser simplemente una imagen.
 
 * Después de que el encuestado acabe de responder a todas las preguntas y decida terminar el cuestionario, la aplicación guarda la información recogida en un archivo para su posterior análisis. 
 
 * Esta aplicación está desarrollada gracias a un paquete de **node.js** llamado ***Electron*** el cuál permite crear aplicaciones de escritorio con interfaces gráficas usando las mismas tecnologías que se usan para la creación de las páginas web: **HTML, Javascript y CSS**. Esta aplicación por ahora NO es multiplataforma garantizando de momento que se puede usar en el sistema operativo **Windows**.
+
+* Si el usuario detecta cualquier error y desea compartirlo para mejorar el desarrollo futuro de la aplicación se recomienda abrir una incidencia (_new issue_) en este enlace: [Inciencias](https://github.com/SalcedoManuel/Paisajes-Sonoros/issues) y marcar como etiqueta la opción _bug_. 
+
+* Si por el contrario tiene una duda que no resuelve ni el manual de ayuda ni esta wiki, por favor escríbame a este correo: m.salcedoa.2016@alumnos.urjc.es . También puede abrir una [incidencia](https://github.com/SalcedoManuel/Paisajes-Sonoros/issues) y seleccionar como etiqueta la opción _question_.
 
 # Versión para Windows y Linux
 
