@@ -185,3 +185,142 @@
 # Diario de Desarrollo 27 [08/08/2022]
 [Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/368c2407d91c8d8e464033f08489659269292438)
 * Modificado el "functions_quiz.js" mejorando la forma en la que guarda la fecha.
+
+# Diario de Desarrollo 28 [10/08/2022]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/e40d38d0b8c1a40dd719b47d9c669d650b50126b)
+* Modificado la función de "index_readfile.js" para que muestre las gráficas de forma más estética.
+* Creadas funciones de apoyo para dibujar las gráficas y las tablas con el fin de optimizar el código: "functions_canvas.js", "functions_readfile.js" y "functions_tableinfo.js".
+* Editado el index.html, quiz.html y read_file.html introduciendo una barra de navegación.
+* Editadas las hojas de estilos style.css, style_create.css, style_nav.css y creado "style_read.css".
+
+# Diario de Desarrollo 29 [13/08/2022]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/17c8c8bf3413cdf2130c7018c1820ddf95eac3ca)
+* Editadas los ficheros de ayuda (functions_canvas.js, functions_readfile.js y functions_tableinfo.js) para mostrar los resultados con el fin de mejorar visualmente los resultados.
+
+# Diario de Desarrollo 30 [14/08/2022]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/f1bca52d0f89c5a2c4e28e78c0d81657fb5952f7)
+* Introduciendo el logo de la aplicación "logo.ico".
+
+# Diario de Desarrollo 31 [24/08/2022]
+[Enlace al Commit - Rellenar Cuestionario](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/63468b613fcfcf1352f8f1c0cd235f7ba82d146b)
+[Enlace al Commit - Estilos](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/23c878a826cd520de60d6de7d327888d2b72c970)
+
+* Adaptado el index.html a una nueva versión más fácil para el encuestado.
+* Mejora del index-quiz.html para poder editar el main.json y guardar el número de avances realizados.
+
+* Edita el create_quiz.html mejorando la interfaz para hacer más sencillo el uso.
+* Se modifica index.js para apoyar la mejora realizada en el create_quiz.html.
+* Mejora de los estilos para adaptarla a los nuevas mejoras visuales y poder ofrecer nuevas ventajas.
+
+# Diario de Desarrollo 32 [27/08/2022]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/48152ee722dfc3897d669828c21633234390e8ae)
+
+* Se introduce el modo administrador en la aplicación en el fichero index-quiz.js para poder ocultar opciones a los encuestados.
+* Mejora de estilos en style_read.css.
+
+# Diario de Desarrollo 33 [2/09/2022]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/b027e991d40ecc31742741da5a9439b174abfd1a#diff-58417e0f781b6656949d37258c8b9052ed266e2eb7a5163cad7b0863e6b2916a)
+* Finalizado la primera versión (Versión Alpha).
+* Introducción de los ejemplos de escucha de los cuestionarios.
+* Adaptación del cuestionario a las nuevas normas marcadas.
+* Reorganización de la ubicación los ficheros.
+* Creación de plantillas por defecto de las que luego se toman como referencia.
+
+# Diario de Desarrollo 34 [2/09/2022]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/a323007b23c8ab704ee054c3546956d8523e16e3)
+* Corrección de los bugs de la versión Alpha.
+* Introducción la carpetas quiz_files y quiz_savings donde en la primera se guardarán los enunciados de los cuestionarios y en la segunda los resultados de los mismos.
+
+# Diario de Desarrollo 35 [16/09/2022]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/7e623955d53b7606b5d31c83682367fb7e437e47)
+* Corrección de las coordenadas de las gráficas, algunos puntos no salen como debe ser.
+* Nueva versión desplegada 0.1.1 -> Versión Beta desarrollada.
+
+# Diario de Desarrollo 36 [1/10/2022]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/cc02d899ce3c9cefb30a7378d7a320691817dedd)
+* Corrección de errores de canvas "functions_canvas.js".
+
+# Diario de Desarrollo 37 [11/11/2022]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/3e1a758edecd2694f87b2284dbc6d708d277fe63)
+* Introducción de los nuevos audios de referencia.
+
+# Diario de Desarrollo 38 [15/11/2022]
+[Enlace al Commit - Archivos a evaluar](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/0c4e7231a346f587f23662193bbac03dd2b3d290)
+[Enlace al Commit - Create Quiz](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/8e643675694bfa11fab2ecd7f0915e07051c3bc5)
+[Enlace al Commit - Index](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/0b67d7e0dca0f93183d8a7375a4e70ccabe9a733)
+* Subida de los audios y audios con vídeo a evaluar.
+
+* Introducción de la opción de la ubicación de los recursos. 
+* Se optimiza el código.
+
+* Se actualiza el texto explicativo del inicio de la aplicación.
+
+# Diario de Desarrollo 39 [6/12/2022]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/a29c5ed09548f2f4fcaf6decce48b71660006f3b)
+* Actualización del index_quiz.js y del functions_quiz.js optimizando las variables para recoger mejor los valores a la hora de rellenar el cuestionario.
+
+# Diario de Desarrollo 40 [7/12/2022]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/f90969217c2a3d5719bcde9f9d03f8b1b6ea58e2)
+* Introducción de las nuevas preguntas a evaluar.
+
+# Diario de Desarrollo 41 [8/12/2022]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/621de289b467c1c883d258cb488a456933da23c1)
+* Introducción de la aleatorización de la aparición de las preguntas, adaptado el functions_quiz.js para ello.
+
+# Diario de Desarrollo 42 [13/12/2022]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/9e116d36edc6e9899c874d7f484385fd87270e08)
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/4c2d3b5d36f20ad11cb7b2d16d191e9a4e4b87af)
+
+* Introducción de la opción de recogida de ficheros online. Adaptado el functions_create.js para ello.
+* Nuevos estilos style_create.css
+
+# Diario de Desarrollo 43 [14/12/2022]
+[Enlace al Commit - Index Quiz](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/9586e8d5f77291035228e647197765c836a2bc4a)
+[Enlace al Commit - Menu Principal](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/c8c96c9c22552996f2bfc38590f6c344f82ea2bf)
+
+* Se mejora el sistema añadiendo sistema de verificación a los ficheros online.
+
+* Se introduce la opción de ocultar o mostrar la información.
+
+# Diario de Desarrollo 44 [24/1/2023]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/481548836ee09e2711a5351989b5a8d4ca49f931)
+* Se arregla un problema que impedía ejecutar los audios de apoyo una vez empaquetada la aplicación.
+
+# Diario de Desarrollo 45 [24/1/2023]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/481548836ee09e2711a5351989b5a8d4ca49f931)
+* Se arregla un problema que impedía ejecutar los audios de apoyo una vez empaquetada la aplicación.
+* Finalizada la versión 1.1.0
+
+# Diario de Desarrollo 46 [24/1/2023]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/6b66b9fac216644b171d3cf6f6c57cd28a5ec871)
+* Mejoras estéticas.
+* Nueva versión 1.2.0
+
+# Diario de Desarrollo 47 [20/3/2023]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/e555e7df609bb9f76887d8140b73cbe74d4ddfb9)
+* Se optimiza el join_quizzes.js para permitir la entrada de los cuestionarios hechos por la web.
+
+# Diario de Desarrollo 48 [15/4/2023]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/cd5a5d7447796d0a3a58523c918dd06b057689bd)
+* Importante Optimización de las funciones de canvas.
+* Nuevas funciones independientes como el modo administrador y la mejora de los alertas de la barra de navegación.
+
+# Diario de Desarrollo 49 [6/5/2023]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/3652e98f667fd9986fee5fce7fa1cbc6fdfb5775)
+* Cambio drástico a la sección de mostrar resultados sustituyendo todas las gráficas por las gráficas de Chart.js
+* Introducidas gráficas de cronología.
+* Introducidas gráficas de preguntas sobre el participante.
+* Introducidas gráficas sobre los PS.
+* Nuevos estilos desarrollados.
+* Versión 1.2.1
+
+# Diario de Desarrollo 50 [7/5/2023]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/217ce9fd4cddc34c0169d9afacf935e04a9be29f)
+
+* Introducción de las gráficas de rosca y de puntos con radar en las gráficas del entorno.
+* Optimización de los estilos.
+
+# Diario de Desarrollo 51 [7/5/2023]
+[Enlace al Commit](https://github.com/SalcedoManuel/Paisajes-Sonoros/commit/3386bd523d01ab24e8793a841f486b610a3a14a1)
+
+* Corrección de los errores quede SetAdminMode.js y de Navigation.js
