@@ -144,11 +144,13 @@ Luego de haber seleccionado el Cuestionario se muestran las preguntas generales 
 |-----------------------------------------------------|
 | Figura 12. Preguntas Generales del Cuestionario |
 
+> * Como se puede apreciar aparece en la imagen de la Figura 12 el código QR sirve para facilitar el descargar la aplicación. El usuario podrá introducir la puntuación de manera manual o usando las flechas.
+
 | ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_un_cuestionario_html3-1.PNG) |
 |-----------------------------------------------------|
 | Figura 13. Instrucciones para rellenar el cuestionario |
 
-> * Como se puede apreciar aparece en la imagen de la Figura 12 el código QR sirve para facilitar el descargar la aplicación. El usuario podrá introducir la puntuación de manera manual o usando las flechas.
+
 
 | ![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/rellenar_un_cuestionario_html4.PNG) |
 |-----------------------------------------------------|
@@ -188,58 +190,53 @@ Una vez seleccionado una de las dos opciones se da por cerrado completamente el 
 A continuación, se muestra página que muestra los resultados de los Cuestionarios.
 |![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/mostrar_resultados_html.PNG)|
 |----------------------|
-|Figura 20. Página principal de "Mostar Resultados de los Cuestionarios".|
+|Figura 19. Página principal de "Mostar Resultados de los Cuestionarios".|
 
 Para observar los cuestionarios que se han realizado al menos una vez es necesario pulsar el botón "Cargar Resultados".
 |![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/mostrar_resultados_html2.PNG)|
 |------------|
 |Figura 21. Cargar los Resultados del Cuestionario.|
 
-Para observar los cuestionarios que se han realizado al menos una vez es necesario pulsar el botón "Cargar Resultados".
-|![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/mostrar_resultados_html2.PNG)|
+Para observar los resultados de un fichero ajeno a la aplicación es necesario pulsar el botón "Cargar Fichero con Resultados".
+|![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/mostrar_resultados_html3.PNG)|
 |------------|
 |Figura 22. Cargar los Resultados del Cuestionario.|
 
 
-Después de clickear la opción para mostrar los resultados en la tabla aparecerán ordenados dependiendo de la fecha de realización.
+Después de clickear alguna de las dos opciones para mostrar los resultados en la tabla y en los gráficos aparecerán ordenados en función del orden en el fichero.
 
-|![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/mostrar_resultados_html3.PNG)|
+|![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/mostrar_resultados_html3-1.PNG)|
 |-----------------|
-|Figura 17. Resúmenes de los Resultados.|
+|Figura 23. Resúmenes de los Resultados.|
 
 Además de enseñar un resumen rápido de los resultados se puede observar los resultados de cada pregunta, mostrando en cada una de ellas el número de participantes que seleccionaron esa opción y el porcentaje en relación al total.
 
 |![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/mostrar_resultados_html4.PNG)|
 |-------------|
-|Figura 18. Resultados sobre la pregunta "Edades de los Participantes"|
+|Figura 24. Resultados sobre la pregunta del grado de detección del descriptor Agradable|
+
+Una vez terminadas las tres partes de tablas aparecerá la sección "Gráfico sobre el entorno". En estas partes aparecerán tres tipos de gráficas:
+> * La cronología.
+> * Preguntas sobre el conocimiento del encuestado del entorno y la nota test HearWHO.
+> * Descriptores y preguntas sobre el paisaje sonoro. 
 
 |![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/mostrar_resultados_html6.PNG)|
 |------------|
-|Figura 19. Resultados a la pregunta "¿Conoces el escenario?"|
+|Figura 25. Cronología de la recogida de cuestionarios de Audio|
 
 También se puede apreciar el resumen de las preguntas genéricas en el que en una columna se pondrá la toma que más se asemeja a la descripción y en la columna de la derecha la toma que menos cumple.
 
 |![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/mostrar_resultados_html7.PNG)|
 |--------|
-|Figura 20. Resumen de las Preguntas Genéricas|
+|Figura 26. Resumen de las Preguntas Genéricas|
 
-Una de las representaciones que aparecen en la ISO/TS 12913-3:2019 es el diagrama que aparece en la Figura 21.
-Este diagrama es muy útil para observar si la toma es caótica, monótona o vibrante...
+La última parte de las gráficas, en concreto las gráficas que marcan los descriptores y su grado de presencia. Las representaciones seguidas siguen la norma ISO/TS 12913-3:2019 y el diagrama se corresponde con la Figura 27.
+
 
 |![Ejemplo de una representación gráfica.](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/grafico_image.PNG)|
 |----------------------|
-|Figura 21. Representación gráfica mostrada en la ISO/TS 12913-3:2019|
+|Figura 27. Representación gráfica mostrada en la ISO/TS 12913-3:2019|
 
-## ¿Cómo se calcula el diagrama?
-
-Pues siguiendo lo enunciado en la ISO/TS 12913-3 el diagrama es una representación de dos fórmulas.
->*FÓRMULA A*: Pleasantness = (pleasant - annoying) + cos(45º)x(calm - chaotic) + cos(45º)x(vibrant - monotonous)
->
->*FÓRMULA B*: Eventfulness = (eventful - uneventful) + cos(45º)x(chaotic - calm) + cos(45º)x(vibrant - monotonous)
-
-Después del cálculo se obtendrá un valor el cuál habrá que normalizar, para ello se procede a dividir cada valor de cada fórmula por el valor máximo que puede obtener de cada fórmula que es *1+√2*.
-
-Ahora que se posee el valor de cada fórmula hay que averiguar a que cuadrante pertenece ese valor, si al cuadrante "Vibrante", al cuadrante "Calma", al cuadrante "Monótono" o al cuadrante "Caótico".
 
 **¿Cómo sabemos a qué cuadrante pertenece?**
 
@@ -260,11 +257,16 @@ Si el valor de Uneventful es mayor que el valor de Eventful y el valor de Pleasa
 
 Si el valor de Uneventfull es mayor que el valor de Eventful y el valor de Annoying es mayor al valor de Pleasant el valor está en el cuadrante de abajo a la izquierda.
 
-Conociendo el cuadrante correspondiente se calcula el ángulo que forma la componente Pleasantness y la componente Eventfulness a través de la arcotangente. Este ángulo se multiplica con los puntos normalizados
+Conociendo las coordenadas de cada componente se dibuja el punto en la gráfica. Otro tema a mencionar son el diagrama en forma de radar el cuál muestra el valor medio de cada componente mostrando de forma muy visual que componente tiene mayor grado. Esto se puede ver en la figura 28 y 29.
+ 
 
 |![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/mostrar_resultados_html8.PNG)|
 |--------------|
-|Figura 22. Representación del diagrama de la ISO/TS 12913-3:2019 en la aplicación.|
+|Figura 28. Representación gráfica de los resultados de un paisaje sonoro.|
+
+|![](https://github.com/SalcedoManuel/Paisajes-Sonoros/blob/main/wiki/mostrar_resultados_html9.PNG)|
+|--------------|
+|Figura 28. Representación gráfica con un gráfico de puntos y radar de un paisaje sonoro.|
 
 # Diario de Desarrollo.
 ## [Diario de Desarrollo 1 [23/06/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-1-23062022)
