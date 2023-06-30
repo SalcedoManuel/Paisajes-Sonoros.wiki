@@ -127,7 +127,7 @@ Una vez iniciado el proceso de recogida se puede volver un paso atrás a través
 | Figura 9. Opciones del Cuestionario |
 
 
-> * La opción de la izquierda sirve para introducir las direcciones de los cuestionarios online pudiendo introducir un cuestionario ajeno sin necesidad de descargar nada (ya lo hace la aplicación por nosotros).
+> * La opción de la izquierda "Buscar Cuestionario Online" sirve para introducir las direcciones de los cuestionarios online pudiendo introducir un cuestionario ajeno sin necesidad de descargar nada (ya lo hace la aplicación por nosotros).
 
 > * La opción del centro "Iniciar Recogida de Datos" comienza el cuestionario que ya se ha elegido anteriormente. En caso de no haber hecho ninguno antes no se activará esta función al no haber ninguno hecho.
 
