@@ -269,25 +269,8 @@ Conociendo las coordenadas de cada componente se dibuja el punto en la gráfica.
 |Figura 28. Representación gráfica con un gráfico de puntos y radar de un paisaje sonoro.|
 
 # Diario de Desarrollo.
-## [Diario de Desarrollo 1 [23/06/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-1-23062022)
-## [Diario de Desarrollo 2 [23/06/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-2-23062022)
-## [Diario de Desarrollo 3 [23/06/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-3-23062022)
-## [Diario de Desarrollo 4 [23/06/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-4-23062022)
-## [Diario de Desarrollo 5 [24/06/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-5-24062022)
-## [Diario de Desarrollo 6 [02/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-6-02072022)
-## [Diario de Desarrollo 7 [03/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-7-03072022)
-## [Diario de Desarrollo 8 [04/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-8-04072022)
-## [Diario de Desarrollo 9 [04/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-9-04072022)
-## [Diario de Desarrollo 10 [04/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-10-04072022)
-## [Diario de Desarrollo 11 [05/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-11-05072022)
-## [Diario de Desarrollo 12 [06/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-12-06072022)
-## [Diario de Desarrollo 13 [13/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-13-13072022)
-## [Diario de Desarrollo 14 [08/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-14-14072022)
-## [Diario de Desarrollo 15 [09/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-15-09072022)
-## [Diario de Desarrollo 16 [13/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-16-13072022)
-## [Diario de Desarrollo 17 [14/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-17-14072022)
-## [Diario de Desarrollo 18 [15/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-18-15072022)
-## [Diario de Desarrollo 19 [17/07/2022]](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo#diario-de-desarrollo-19-17072022)
+
+Para acceder al diario de desarrollo pulse [aquí](https://github.com/SalcedoManuel/Paisajes-Sonoros/wiki/Diario-de-Desarrollo).
 
 # Páginas usadas para la Aplicación
 * [Lectura de archivos.](https://developer.mozilla.org/en-US/docs/Web/API/FileList)
