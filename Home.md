@@ -84,11 +84,11 @@ A continuación se muestran las tres funciones principales.
 |--------------------------------------------------------------------------------------------|
 | Figura 5. Se muestra la sección "Crear tu Cuestionario" |
 
-* En el primer punto se debe añadir el nombre del Cuestionario de forma que se pueda distinguir cada cuestionario. 
+**  En el primer punto se debe añadir el nombre del Cuestionario de forma que se pueda distinguir cada cuestionario. 
 
-* En el segundo punto se introduce si los recursos serán online o serán ficheros en local.
+** En el segundo punto se introduce si los recursos serán online o serán ficheros en local.
 
-* En el tercer punto aparecen dos opciones desplegables, en la de la izquierda (desplegada) se pulsará sobre el número que marque cuántos paisajes sonoros habrá. En la segunda opción aparece los sistemas de grabación o el número de grabaciones que se harán por cada lugar. Ambos valores se mostrarán de inicio como el de la derecha sin desplegar, solo cuando se sitúa el ratón por encima de uno de ellos se muestran la opciones. Se decidió de origen capar tanto el número de lugares como las grabaciones por lugar a **3** cada uno. Esto hace solo sea necesario como máximo introducir 9 archivos de audio y de apoyo visual.
+** En el tercer punto aparecen dos opciones desplegables, en la de la izquierda (desplegada) se pulsará sobre el número que marque cuántos paisajes sonoros habrá. En la segunda opción aparece los sistemas de grabación o el número de grabaciones que se harán por cada lugar. Ambos valores se mostrarán de inicio como el de la derecha sin desplegar, solo cuando se sitúa el ratón por encima de uno de ellos se muestran la opciones. Se decidió de origen capar tanto el número de lugares como las grabaciones por lugar a **3** cada uno. Esto hace solo sea necesario como máximo introducir 9 archivos de audio y de apoyo visual.
 >* Después de introducir todos los valores (Si no se modifica el valor de lugares, no se pasa al siguiente paso) se pulsa el botón "Iniciar recogida de archivos".
 Una vez iniciado el proceso de recogida se puede volver un paso atrás a través del botón "Modificar número de audios". Como se puede pareciar en la Figura 6.
 
